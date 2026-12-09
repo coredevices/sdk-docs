@@ -1,0 +1,32 @@
+{
+  "appmessage": [
+    "app message"
+  ],
+  "app message": [
+    "appmessage"
+  ],
+  "pkjs": [
+    "pebblekit js"
+  ],
+  "pebblekit js": [
+    "pkjs"
+  ],
+  "watchface": [
+    "watch face"
+  ],
+  "watch face": [
+    "watchface"
+  ],
+  "watchapp": [
+    "watch app"
+  ],
+  "watch app": [
+    "watchapp"
+  ],
+  "long press": [
+    "long click"
+  ],
+  "press": [
+    "click"
+  ]
+}

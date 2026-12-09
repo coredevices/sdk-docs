@@ -272,6 +272,12 @@ jobs:
           ALGOLIA_API_KEY: ${{ github.event_name != 'pull_request' && secrets.ALGOLIA_API_KEY || '' }}
           ALGOLIA_SEARCH_KEY: ${{ github.event_name != 'pull_request' && secrets.ALGOLIA_SEARCH_KEY || '' }}
           ALGOLIA_PREFIX: developer-repebble-com-prod-
+          # Site search (pebble-cluster appsearch Meilisearch). URL, search
+          # key and prefix are public; only the write key is a secret.
+          MEILI_URL: https://appsearch.cluster.repebble.com/meili
+          MEILI_SEARCH_KEY: ea4e16ddd1daca8bea26763399535e188afab88b4bd26f7898c793d3b7f4087d
+          MEILI_PREFIX: sdkdocs-
+          MEILI_WRITE_KEY: ${{ github.ref == 'refs/heads/main' && github.event_name != 'pull_request' && secrets.MEILI_WRITE_KEY || '' }}
 
       # Read by watch-pebbleos.yml to tell whether pebbleos main has moved.
       - name: Stamp the PebbleOS revision

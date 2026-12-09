@@ -16,6 +16,38 @@
       "attribute_for_distinct": "urlDisplay",
       "highlight_pre_tag": "<span class=\"search__result__highlight\">",
       "highlight_post_tag": "</span>"
+    },
+    "meili": {
+      "searchableAttributes": [
+        "title",
+        "sectionTitle",
+        "splitSectionTitle",
+        "content",
+        "type"
+      ],
+      "distinctAttribute": "urlDisplay",
+      "rankingRules": [
+        "words",
+        "typo",
+        "proximity",
+        "attribute",
+        "sort",
+        "exactness"
+      ],
+      "synonyms": {
+        "emery": [
+          "pebble time 2"
+        ],
+        "pebble time 2": [
+          "emery"
+        ],
+        "gabbro": [
+          "pebble round 2"
+        ],
+        "pebble round 2": [
+          "gabbro"
+        ]
+      }
     }
   },
   "blog-posts": {
@@ -38,6 +70,24 @@
       "attribute_for_distinct": "urlDisplay",
       "highlight_pre_tag": "<span class=\"search__result__highlight\">",
       "highlight_post_tag": "</span>"
+    },
+    "meili": {
+      "searchableAttributes": [
+        "title",
+        "sectionTitle",
+        "content",
+        "type"
+      ],
+      "distinctAttribute": "urlDisplay",
+      "rankingRules": [
+        "words",
+        "typo",
+        "proximity",
+        "attribute",
+        "sort",
+        "exactness",
+        "age:asc"
+      ]
     }
   },
   "documentation": {
@@ -61,6 +111,24 @@
       "attribute_for_distinct": null,
       "highlight_pre_tag": "<span class=\"search__result__highlight\">",
       "highlight_post_tag": "</span>"
+    },
+    "meili": {
+      "searchableAttributes": [
+        "title",
+        "splitTitle",
+        "summary",
+        "type"
+      ],
+      "distinctAttribute": null,
+      "rankingRules": [
+        "words",
+        "typo",
+        "proximity",
+        "attribute",
+        "sort",
+        "exactness",
+        "ranking:desc"
+      ]
     }
   },
   "examples": {
@@ -79,6 +147,22 @@
       "attribute_for_distinct": null,
       "highlight_pre_tag": "<span class=\"search__result__highlight\">",
       "highlight_post_tag": "</span>"
+    },
+    "meili": {
+      "searchableAttributes": [
+        "title",
+        "summary",
+        "type"
+      ],
+      "distinctAttribute": null,
+      "rankingRules": [
+        "words",
+        "typo",
+        "proximity",
+        "attribute",
+        "sort",
+        "exactness"
+      ]
     }
   },
   "community-resources": {
@@ -97,6 +181,22 @@
       "attribute_for_distinct": null,
       "highlight_pre_tag": "<span class=\"search__result__highlight\">",
       "highlight_post_tag": "</span>"
+    },
+    "meili": {
+      "searchableAttributes": [
+        "title",
+        "content",
+        "type"
+      ],
+      "distinctAttribute": null,
+      "rankingRules": [
+        "words",
+        "typo",
+        "proximity",
+        "attribute",
+        "sort",
+        "exactness"
+      ]
     }
   },
   "other": {
@@ -114,6 +214,21 @@
       "attribute_for_distinct": null,
       "highlight_pre_tag": "<span class=\"search__result__highlight\">",
       "highlight_post_tag": "</span>"
+    },
+    "meili": {
+      "searchableAttributes": [
+        "title",
+        "content"
+      ],
+      "distinctAttribute": null,
+      "rankingRules": [
+        "words",
+        "typo",
+        "proximity",
+        "attribute",
+        "sort",
+        "exactness"
+      ]
     }
   }
 }

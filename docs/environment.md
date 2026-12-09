@@ -62,7 +62,27 @@ The URL of the server on which the documentation sources are being built.
 The production and staging values are private, so if you do not work for Pebble
 you will have to omit it from the environment (or `.env` file). Sorry
 
+## MEILI_*
+
+The site search is [Meilisearch](https://www.meilisearch.com) on pebble-cluster
+(`flux/apps/appsearch`, indexes `sdkdocs-*`). The build writes the records
+when `MEILI_URL`, `MEILI_WRITE_KEY` and `MEILI_PREFIX` are set; the browser
+searches with `MEILI_URL`, `MEILI_SEARCH_KEY` and `MEILI_PREFIX`. The public
+values are in `.github/workflows/build.yml`; the write key is the repository
+secret `MEILI_WRITE_KEY`. A failed write is a CI error annotation, not a
+failed build.
+
+```
+MEILI_URL=https://appsearch.cluster.repebble.com/meili
+MEILI_WRITE_KEY=
+MEILI_SEARCH_KEY=
+MEILI_PREFIX=sdkdocs-
+```
+
 ## ALGOLIA_*
+
+Algolia is kept as the browser's fallback when Meilisearch fails, so the
+build writes both.
 
 The site search is powered by [Algolia](https://algolia.com). There are four
 environment variables that are required to turn on indexing at build time and

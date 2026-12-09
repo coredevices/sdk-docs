@@ -48,14 +48,20 @@ function processResult(result) {
   }
 }
 
+// Meilisearch (config.meili) answers; Algolia is the fallback when it fails.
 function Search(config) {
-  if (!config.appId || !config.apiKey || !config.prefix) {
-    console.warn("Algolia environment variables not configured - search disabled");
+  if (config.meili && config.meili.url && config.meili.key && config.meili.prefix) {
+    this.meili = config.meili;
+  }
+  if (config.appId && config.apiKey && config.prefix) {
+    this.client = new AlgoliaSearch(config.appId, config.apiKey, { method: 'https' });
+    this.prefix = config.prefix;
+  }
+  if (!this.meili && !this.client) {
+    console.warn("Search environment variables not configured - search disabled");
     return;
   }
 
-  this.client = new AlgoliaSearch(config.appId, config.apiKey, { method: 'https' });
-  this.prefix = config.prefix;
   this.searchNumber = 0;
   this.lastQuery = null;
   this.searchOptions = config.options;
@@ -110,17 +116,120 @@ Search.indexes = {
 };
 
 Search.prototype.search = function (query) {
-  if (!this.client) return;
+  if (!this.meili && !this.client) return;
 
   if (query === this.lastQuery) {
     return;
   }
+  this.lastQuery = query;
+  // Bumped before clearing too, so a late answer can't reopen the results.
+  this.searchNumber += 1;
+  var thisNumber = this.searchNumber;
   if (query.length <= 2) {
     this.emitEvent('clear');
     return;
   }
-  this.searchNumber += 1;
-  var thisNumber = this.searchNumber;
+  if (!this.meili) {
+    this.searchAlgolia(query, thisNumber);
+    return;
+  }
+  this.searchMeili(query).then(function (results) {
+    if (thisNumber === this.searchNumber) {
+      this.emitEvent('results', [ results ]);
+    }
+  }.bind(this), function (err) {
+    if (thisNumber !== this.searchNumber) return;
+    console.warn('Meilisearch failed, using Algolia', err);
+    if (this.client) {
+      this.searchAlgolia(query, thisNumber);
+    } else if (thisNumber === this.searchNumber) {
+      this.emitEvent('error', [ err ]);
+    }
+  }.bind(this));
+};
+
+// Results in the shape of Algolia's, keyed by index type, empty ones left out.
+Search.prototype.searchMeili = function (query) {
+  return Promise.resolve().then(function () {
+    return this.searchMeiliNow(query);
+  }.bind(this));
+};
+
+// Highlight markers outside HTML: the text is escaped first, then they
+// become the highlight span (Meilisearch does not escape _formatted).
+var HL_PRE = '\uE000';
+var HL_POST = '\uE001';
+
+function highlightedHtml(text) {
+  return text.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;').replace(/'/g, '&#39;')
+    .split(HL_PRE).join('<span class="search__result__highlight">')
+    .split(HL_POST).join('</span>');
+}
+
+Search.prototype.searchMeiliNow = function (query) {
+  var meili = this.meili;
+  var controller = new AbortController();
+  setTimeout(function () { controller.abort(); }, 2500);
+  var strategy = meili.strategy || 'all';
+  // Algolia's removeWordsIfNoResults 'firstWords': Meilisearch drops words
+  // from the end, so reverse them (404 page: the last path segment matters).
+  if (strategy === 'firstWords') {
+    query = query.split(/\s+/).reverse().join(' ');
+    strategy = 'last';
+  }
+  var types = Object.keys(Search.indexes);
+  var run = function (strategy) {
+    var queries = types.map(function (type) {
+      return {
+        indexUid: meili.prefix + type,
+        q: query,
+        limit: meili.limit || 8,
+        matchingStrategy: strategy,
+        attributesToCrop: [ 'content', 'summary' ],
+        cropLength: 40,
+        attributesToHighlight: [ 'content', 'summary' ],
+        highlightPreTag: HL_PRE,
+        highlightPostTag: HL_POST
+      };
+    });
+    return fetch(meili.url + '/multi-search', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'Authorization': 'Bearer ' + meili.key },
+      body: JSON.stringify({ queries: queries }),
+      signal: controller.signal
+    }).then(function (response) {
+      if (!response.ok) throw new Error('Meilisearch HTTP ' + response.status);
+      return response.json();
+    });
+  };
+  var toResults = function (content) {
+    var results = {};
+    content.results.forEach(function (result, i) {
+      if (result.hits.length === 0) return;
+      results[types[i]] = {
+        index: result.indexUid,
+        hits: result.hits.map(function (hit) {
+          var formatted = hit._formatted || {};
+          hit._snippetResult = {};
+          if (formatted.content) hit._snippetResult.content = { value: highlightedHtml(formatted.content) };
+          if (formatted.summary) hit._snippetResult.summary = { value: highlightedHtml(formatted.summary) };
+          return hit;
+        })
+      };
+    });
+    return results;
+  };
+  // Every word must match, as with Algolia; only when nothing does are
+  // trailing words dropped ('last' does that from the start).
+  return run(strategy).then(function (content) {
+    var results = toResults(content);
+    if (Object.keys(results).length || strategy === 'last') return results;
+    return run('last').then(toResults);
+  });
+};
+
+Search.prototype.searchAlgolia = function (query, thisNumber) {
   this.client.startQueriesBatch();
   Object.keys(Search.indexes).forEach(function (type) {
     this.client.addQueryInBatch(this.prefix + type, query, this.searchOptions);
@@ -130,10 +239,12 @@ Search.prototype.search = function (query) {
       return;
     }
     if (! success) {
-      this.emitEvent('error', new Error('Algolia responded with a failure event.'));
+      this.emitEvent('error', [ new Error('Algolia responded with a failure event.') ]);
+      return;
     }
     if (! content.results) {
-      this.emitEvent('error', new Error('No results returned from Algolia.'));
+      this.emitEvent('error', [ new Error('No results returned from Algolia.') ]);
+      return;
     }
     var results = {};
     content.results.forEach(function (result) {

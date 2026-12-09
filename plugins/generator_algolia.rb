@@ -18,6 +18,9 @@ require 'algolia'
 require 'slugize'
 require 'dotenv'
 require 'securerandom'
+require 'digest'
+require 'json'
+require 'net/http'
 
 module Jekyll
   class GeneratorAlgolia < Generator
@@ -28,17 +31,18 @@ module Jekyll
       Dotenv.load
     end
 
+    # Records go to Meilisearch (the site's search, MEILI_*) and to Algolia
+    # (ALGOLIA_*, the browser's fallback); either can be left unconfigured.
     def generate(site)
       @site = site
-      config = get_config
-      return unless config
+      algolia = get_config
+      meili = meili_config
+      return if algolia.nil? && meili.nil?
 
-      @prefix = config['prefix']
       @random_code = random_code
-      @client = Algolia::SearchClient.create(config['app_id'], config['api_key'])
-
-      setup_indexes
-      generate_all
+      records = all_records
+      write_meili(meili, records) if meili
+      write_algolia(algolia, records) if algolia
     end
 
     private
@@ -77,17 +81,27 @@ module Jekyll
       }
     end
 
-    def generate_all
-      requests = [].concat(generate_blog_posts,
-                           generate_guides,
-                           generate_community_resources,
-                           generate_documentation,
-                           generate_none_guide_guides,
-                           generate_other).compact
+    # [{ index: 'guides', body: {...} }, ...]; the index name gets each
+    # engine's prefix when written.
+    def all_records
+      [].concat(generate_blog_posts,
+                generate_guides,
+                generate_community_resources,
+                generate_documentation,
+                generate_none_guide_guides,
+                generate_other).compact
+    end
 
-      @client.multiple_batch(
-        Algolia::Search::BatchParams.new(requests: requests)
-      )
+    def write_algolia(config, records)
+      @prefix = config['prefix']
+      @client = Algolia::SearchClient.create(config['app_id'], config['api_key'])
+      setup_indexes
+      requests = records.map do |record|
+        Algolia::Search::MultipleBatchRequest.new(
+          action: 'addObject', index_name: "#{@prefix}#{record[:index]}", body: record[:body]
+        )
+      end
+      @client.multiple_batch(Algolia::Search::BatchParams.new(requests: requests))
       delete_stale
     end
 
@@ -127,9 +141,8 @@ module Jekyll
           )
         end
 
-        Algolia::Search::MultipleBatchRequest.new(
-          action: 'addObject',
-          index_name: "#{@prefix}documentation",
+        {
+          index: 'documentation',
           body: {
             'objectID' => item[:url],
             'title' => item[:name],
@@ -142,7 +155,7 @@ module Jekyll
             'ranking' => doc_language_rank[item[:language]] * 1000,
             'randomCode' => @random_code
           }
-        )
+        }
       end.compact
     end
 
@@ -154,9 +167,8 @@ module Jekyll
         return [] if collection.nil?
 
         collection.docs.map do |resource|
-          Algolia::Search::MultipleBatchRequest.new(
-            action: 'addObject',
-            index_name: "#{@prefix}community-resources",
+          {
+            index: 'community-resources',
             body: {
               'objectID' => resource.url,
               'title' => resource.data['name'],
@@ -166,7 +178,7 @@ module Jekyll
               'type' => 'community resource',
               'randomCode' => @random_code
             }
-          )
+          }
         end
       end
     end
@@ -185,9 +197,8 @@ module Jekyll
 
           url = section[:title].nil? ? post.url : "#{post.url}##{section[:title].slugize}"
 
-          Algolia::Search::MultipleBatchRequest.new(
-            action: 'addObject',
-            index_name: "#{@prefix}blog-posts",
+          {
+            index: 'blog-posts',
             body: {
               'objectID' => url,
               'title' => post.data['title'],
@@ -201,7 +212,7 @@ module Jekyll
               'type' => 'blog post',
               'randomCode' => @random_code
             }
-          )
+          }
         end
       end
     end
@@ -218,13 +229,13 @@ module Jekyll
         guide.get_sections.map do |section|
           url = section[:title].nil? ? guide.url : "#{guide.url}##{section[:title].slugize}"
 
-          Algolia::Search::MultipleBatchRequest.new(
-            action: 'addObject',
-            index_name: "#{@prefix}guides",
+          {
+            index: 'guides',
             body: {
               'objectID' => url,
               'title' => guide.data['title'],
               'sectionTitle' => section[:title],
+              'splitSectionTitle' => split_camel_case(section[:title]),
               'url' => url,
               'urlDisplay' => guide.url,
               'content' => HTMLEntities.new.decode(section[:contents]),
@@ -233,7 +244,7 @@ module Jekyll
               'type' => 'guide',
               'randomCode' => @random_code
             }
-          )
+          }
         end
       end
     end
@@ -246,13 +257,13 @@ module Jekyll
           anchor = section[:id] || section[:title]&.slugize
           url = anchor.nil? ? page.url : "#{page.url}##{anchor}"
 
-          Algolia::Search::MultipleBatchRequest.new(
-            action: 'addObject',
-            index_name: "#{@prefix}guides",
+          {
+            index: 'guides',
             body: {
               'objectID' => url,
               'title' => page.data['title'],
               'sectionTitle' => section[:title],
+              'splitSectionTitle' => split_camel_case(section[:title]),
               'url' => url,
               'urlDisplay' => page.url,
               'content' => HTMLEntities.new.decode(section[:contents]),
@@ -261,7 +272,7 @@ module Jekyll
               'type' => 'not-guide',
               'randomCode' => @random_code
             }
-          )
+          }
         end
       end
     end
@@ -289,9 +300,8 @@ module Jekyll
 
     def generate_other
       @site.data['search-other'].map do |other|
-        Algolia::Search::MultipleBatchRequest.new(
-          action: 'addObject',
-          index_name: "#{@prefix}other",
+        {
+          index: 'other',
           body: {
             'objectID' => other['id'],
             'title' => other['title'],
@@ -299,8 +309,100 @@ module Jekyll
             'content' => other['description'],
             'randomCode' => @random_code
           }
-        )
+        }
       end
+    end
+
+    def meili_config
+      vars = %w[meili_url meili_write_key meili_prefix]
+      return nil if vars.any? { |var| env_var_defined?(var) }
+
+      vars.to_h { |var| [var.delete_prefix('meili_'), @site.config[var]] }
+    end
+
+    # Settings, then every record, then (once those succeeded) delete the
+    # records an earlier build left behind. A failure is logged as a CI
+    # error but never fails the build: a search outage must not block docs.
+    def write_meili(config, records)
+      @meili = config
+      prefix = config['prefix']
+      indexes = @site.data['search_indexes']
+      synonyms = @site.data['search_synonyms'] || {}
+      tasks = indexes.map do |name, properties|
+        meili = properties['meili'] || {}
+        settings = meili.merge(
+          'synonyms' => synonyms.merge(meili['synonyms'] || {}),
+          'filterableAttributes' => ['randomCode'],
+          'pagination' => { 'maxTotalHits' => 10_000 }
+        )
+        meili(Net::HTTP::Patch, "/indexes/#{prefix}#{name}/settings", settings)['taskUid']
+      end
+      by_index = records.group_by { |record| record[:index] }
+      by_index.each do |name, list|
+        docs = list.map { |r| r[:body].merge('id' => Digest::SHA1.hexdigest(r[:body]['objectID'].to_s)) }
+        docs.each_slice(500) do |batch|
+          tasks << meili(Net::HTTP::Post, "/indexes/#{prefix}#{name}/documents?primaryKey=id", batch)['taskUid']
+        end
+      end
+      meili_wait(tasks)
+
+      stale_filter = "randomCode != \"#{@random_code}\""
+      deletes = indexes.keys.filter_map do |name|
+        # Search counts one record per distinct value, so count the new ones the same way.
+        distinct = indexes[name].dig('meili', 'distinctAttribute')
+        fresh = by_index.fetch(name, []).map { |r| distinct ? r[:body][distinct] : r }.uniq.size
+        stale = meili(Net::HTTP::Post, '/multi-search',
+                      { queries: [{ indexUid: "#{prefix}#{name}", q: '', limit: 0, filter: stale_filter }] }
+                     )['results'][0]['estimatedTotalHits']
+        if stale > fresh
+          meili_error("#{prefix}#{name}: kept #{stale} old records, this build only made #{fresh}")
+          next
+        end
+        meili(Net::HTTP::Post, "/indexes/#{prefix}#{name}/documents/delete", { filter: stale_filter })['taskUid']
+      end
+      meili_wait(deletes)
+      Jekyll.logger.info('Search:', "Meilisearch: #{records.size} records in #{by_index.size} indexes")
+    rescue StandardError => e
+      meili_error("indexing failed: #{e.message}")
+    end
+
+    def meili_error(message)
+      Jekyll.logger.error('Search:', "Meilisearch #{message}")
+      puts "::error title=Meilisearch search index::#{message}" if ENV['GITHUB_ACTIONS']
+    end
+
+    def meili(method, path, body = nil)
+      uri = URI("#{@meili['url']}#{path}")
+      request = method.new(uri, 'Authorization' => "Bearer #{@meili['write_key']}",
+                                'Content-Type' => 'application/json')
+      request.body = JSON.generate(body) unless body.nil?
+      response = Net::HTTP.start(uri.host, uri.port, use_ssl: uri.scheme == 'https',
+                                                     open_timeout: 15, read_timeout: 60) do |http|
+        http.request(request)
+      end
+      raise "#{method::METHOD} #{path}: HTTP #{response.code} #{response.body.to_s[0, 300]}" unless response.is_a?(Net::HTTPSuccess)
+
+      JSON.parse(response.body)
+    end
+
+    def meili_wait(uids, timeout: 900)
+      return if uids.empty?
+
+      deadline = Time.now + timeout
+      loop do
+        tasks = meili(Net::HTTP::Get, "/tasks?limit=#{uids.size}&uids=#{uids.join(',')}")['results']
+        failed = tasks.find { |task| %w[failed canceled].include?(task['status']) }
+        raise "task #{failed['uid']} #{failed['status']}: #{failed.dig('error', 'message')}" if failed
+        return if tasks.size == uids.size && tasks.all? { |task| task['status'] == 'succeeded' }
+        raise "tasks not done after #{timeout}s" if Time.now > deadline
+
+        sleep 2
+      end
+    end
+
+    # "ActionBarLayer" -> "Action Bar Layer", so "action bar" finds it.
+    def split_camel_case(text)
+      text&.gsub(/([a-z0-9])([A-Z])/, '\\1 \\2')
     end
 
     def doc_language_rank

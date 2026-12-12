@@ -179,6 +179,18 @@ jobs:
             python3 scripts/import_pebbleos_docs.py pebbleos /tmp/pebbleos-site --skip-playground
           fi
 
+      # repebble.com/watch runs the firmware watches get on the production
+      # track (eng-dash), not main: publish those release builds too, at
+      # pebbleos/docs/playground-production/<tag>/<platform>/ with a
+      # version.json. watch-pebbleos.yml rebuilds when production moves.
+      - name: Download the production firmware's playground builds
+        env:
+          GH_TOKEN: ${{ github.token }}
+        # Never fails the site build: without these the shop uses the main builds.
+        run: |
+          scripts/fetch_production_playground.sh /tmp/pebbleos-site/source/pebbleos/docs/playground-production \
+            || echo "::warning::production playground builds failed; skipping them"
+
       - name: Publish docs artifact
         uses: actions/upload-artifact@v6
         with:

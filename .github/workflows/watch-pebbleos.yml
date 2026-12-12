@@ -3,11 +3,14 @@ name: Watch PebbleOS
 # The PebbleOS pages track pebbleos main. Rebuild the site when main has moved
 # past the revision the deployed site was built from (pebbleos-revision.txt,
 # written by build.yml), so pebbleos needs no workflow or token of its own.
+# Also rebuild when the production firmware (eng-dash) no longer matches the
+# playground builds published for repebble.com/watch.
 on:
   schedule:
-    # Once a day: pebbleos main moves several times a day, and the docs
-    # can trail it by a day.
+    # Main once a day: it moves several times a day, and the docs can trail
+    # it by a day. Production every hour: a release should reach the shop soon.
     - cron: '17 9 * * *'
+    - cron: '47 * * * *'
   workflow_dispatch:
 
 permissions:
@@ -17,16 +20,27 @@ jobs:
   check:
     runs-on: ubuntu-24.04
     steps:
-      - name: Rebuild the site if pebbleos main has moved
+      - name: Rebuild the site if pebbleos main or production firmware has moved
         env:
           GH_TOKEN: ${{ github.token }}
+          HOURLY: ${{ github.event.schedule == '47 * * * *' }}
         run: |
-          head=$(git ls-remote https://github.com/coredevices/pebbleos refs/heads/main | cut -f1)
-          built=$(curl -fsS https://developer.repebble.com/pebbleos-revision.txt || true)
-          echo "pebbleos main: $head, site: ${built:-unknown}"
-          if [ -z "$head" ] || [ "$head" = "$built" ]; then
+          moved=
+          if [ "$HOURLY" != true ]; then
+            head=$(git ls-remote https://github.com/coredevices/pebbleos refs/heads/main | cut -f1)
+            built=$(curl -fsS https://developer.repebble.com/pebbleos-revision.txt || true)
+            echo "pebbleos main: $head, site: ${built:-unknown}"
+            if [ -n "$head" ] && [ "$head" != "$built" ]; then moved=main; fi
+          fi
+          # Same models and tag check as scripts/fetch_production_playground.sh.
+          prod=$(curl -fsS https://dash.repebble.com/api/ota/production | jq -c '{emery: .obelix, gabbro: .getafix, flint: .asterix} | with_entries(select(.value | type == "string" and test("\\Av[0-9]+(\\.[0-9]+){2,3}\\z")))' || true)
+          site=$(curl -fsS https://developer.repebble.com/pebbleos/docs/playground-production/production.json | jq -c '{emery, gabbro, flint} | with_entries(select(.value | type == "string" and test("\\Av[0-9]+(\\.[0-9]+){2,3}\\z")))' || true)
+          echo "production: ${prod:-unknown}, site: ${site:-none}"
+          if [ -n "$prod" ] && [ "$prod" != '{}' ] && [ "$prod" != "$site" ]; then moved="$moved production"; fi
+          if [ -z "$moved" ]; then
             exit 0
           fi
+          echo "Moved: $moved"
           pending=$(gh run list -R "$GITHUB_REPOSITORY" -w build.yml -b main -L 20 \
             --json status --jq '[.[] | select(.status != "completed")] | length')
           if [ "$pending" -gt 0 ]; then

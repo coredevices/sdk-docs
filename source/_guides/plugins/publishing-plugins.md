@@ -5,6 +5,7 @@ description: |
   it sign users in to a service with OAuth.
 guide_group: plugins
 generate_toc: true
+order: 2
 ---
 
 ## Publish a plugin

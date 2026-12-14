@@ -5,6 +5,7 @@ guide_group: "plugins"
 permalink: "/guides/plugins/preview/"
 menu: true
 generate_toc: true
+order: 1
 ---
 {% raw %}
 **Version:** this guide describes mobile app version 2.0.0. Anything marked **Next release** is in

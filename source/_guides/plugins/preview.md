@@ -173,6 +173,10 @@ can be opened on the watch (plugin-only apps are left out), with the app's uuid 
 `name`, and its `type` (`watchapp` or `watchface`). `launch_app` targets it, taking the app's uuid as
 `instanceId` as well as `uuid`, so a tile showing an app can open it.
 
+The built-in Music plugin (Android) has five actions, all needing `ControlMusic`: `set_playing`
+(`{ on }`), `next_track`, `previous_track`, and (**Next release**) `volume_up` and `volume_down`,
+which each change the volume by one step.
+
 ### Shapes
 
 A property isn't typed as "a number" or "a string". It offers one or more **shapes**: fixed types
@@ -862,6 +866,7 @@ Changes to plugins, permissions and settings pages in each version of the mobile
 - `weather/location` has `hourly_precipitation` (each hour's chance of rain, %) and
   `hourly_precipitation_amount` (mm). A weather provider plugin's are sent to the watch.
 - A source request has `first: true` on a subscription's first request ([Writing a plugin](#writing-a-plugin)).
+- The Music plugin has `volume_up` and `volume_down` actions (Android).
 
 **2.0.0**
 

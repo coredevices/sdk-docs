@@ -1,22 +1,5 @@
 {
   "guides": {
-    "settings": {
-      "searchable_attributes": [
-        "unordered(title)",
-        "unordered(sectionTitle)",
-        "unordered(content)",
-        "unordered(type)"
-      ],
-      "attributes_to_snippet": [
-        "content:40"
-      ],
-      "attributes_for_faceting": [
-        "filterOnly(randomCode)"
-      ],
-      "attribute_for_distinct": "urlDisplay",
-      "highlight_pre_tag": "<span class=\"search__result__highlight\">",
-      "highlight_post_tag": "</span>"
-    },
     "meili": {
       "searchableAttributes": [
         "title",
@@ -51,26 +34,6 @@
     }
   },
   "blog-posts": {
-    "settings": {
-      "searchable_attributes": [
-        "unordered(title)",
-        "unordered(sectionTitle)",
-        "unordered(content)",
-        "unordered(type)"
-      ],
-      "attributes_to_snippet": [
-        "content:40"
-      ],
-      "attributes_for_faceting": [
-        "filterOnly(randomCode)"
-      ],
-      "custom_ranking": [
-        "asc(age)"
-      ],
-      "attribute_for_distinct": "urlDisplay",
-      "highlight_pre_tag": "<span class=\"search__result__highlight\">",
-      "highlight_post_tag": "</span>"
-    },
     "meili": {
       "searchableAttributes": [
         "title",
@@ -91,27 +54,6 @@
     }
   },
   "documentation": {
-    "settings": {
-      "searchable_attributes": [
-        "title",
-        "splitTitle",
-        "unordered(summary)",
-        "unordered(type)"
-      ],
-      "attributes_to_snippet": [
-        "summary:40"
-      ],
-      "attributes_for_faceting": [
-        "language",
-        "filterOnly(randomCode)"
-      ],
-      "custom_ranking": [
-        "desc(ranking)"
-      ],
-      "attribute_for_distinct": null,
-      "highlight_pre_tag": "<span class=\"search__result__highlight\">",
-      "highlight_post_tag": "</span>"
-    },
     "meili": {
       "searchableAttributes": [
         "title",
@@ -132,22 +74,6 @@
     }
   },
   "examples": {
-    "settings": {
-      "searchable_attributes": [
-        "unordered(title)",
-        "unordered(summary)",
-        "unordered(type)"
-      ],
-      "attributes_to_snippet": [
-        "summary:40"
-      ],
-      "attributes_for_faceting": [
-        "filterOnly(randomCode)"
-      ],
-      "attribute_for_distinct": null,
-      "highlight_pre_tag": "<span class=\"search__result__highlight\">",
-      "highlight_post_tag": "</span>"
-    },
     "meili": {
       "searchableAttributes": [
         "title",
@@ -166,22 +92,6 @@
     }
   },
   "community-resources": {
-    "settings": {
-      "searchable_attributes": [
-        "unordered(title)",
-        "unordered(content)",
-        "unordered(type)"
-      ],
-      "attributes_to_snippet": [
-        "content:40"
-      ],
-      "attributes_for_faceting": [
-        "filterOnly(randomCode)"
-      ],
-      "attribute_for_distinct": null,
-      "highlight_pre_tag": "<span class=\"search__result__highlight\">",
-      "highlight_post_tag": "</span>"
-    },
     "meili": {
       "searchableAttributes": [
         "title",
@@ -200,21 +110,6 @@
     }
   },
   "other": {
-    "settings": {
-      "searchable_attributes": [
-        "unordered(title)",
-        "unordered(content)"
-      ],
-      "attributes_to_snippet": [
-        "content:40"
-      ],
-      "attributes_for_faceting": [
-        "filterOnly(randomCode)"
-      ],
-      "attribute_for_distinct": null,
-      "highlight_pre_tag": "<span class=\"search__result__highlight\">",
-      "highlight_post_tag": "</span>"
-    },
     "meili": {
       "searchableAttributes": [
         "title",

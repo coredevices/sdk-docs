@@ -8,7 +8,7 @@ generate_toc: true
 order: 1
 ---
 {% raw %}
-**Version:** this guide describes mobile app version 2.0.0. Anything marked **Next release** is in
+**Version:** this guide describes mobile app version 2.3.0. Anything marked **Next release** is in
 the next release after it. See the [changelog](#changelog) for what changed in each version.
 
 A plugin is a small piece of JavaScript that runs on the phone and:
@@ -117,7 +117,7 @@ Examples now:
 | `calendar`      | `event`                                                           | built-in  |
 | `phone`         | `phone_state`, `find_my_phone`                                    | built-in  |
 | `music`         | `track`                                                           | built-in (Android) |
-| `notifications` | `notification`                                                    | built-in (Android) |
+| `notifications` | `notification`, `ongoing`                                         | built-in (Android) |
 | `watch`         | `switch_setting`, `number_setting`, `text_setting`, `app_setting`, `app` | built-in  |
 | `home`          | `home_lights`, `room_lights`, `light`                             | Hue demo  |
 | `finance`       | `stock`                                                           | Stocks demo |
@@ -138,12 +138,12 @@ start at the place's local midnight: `stepSec` 3600 for `hourly_*`, 86400 for `d
 | --- | --- | --- |
 | `name`, `temperature`, `feels_like`, `high`, `low` | `shortText`, `longText`, `numericValue` | `high`/`low` for the local day |
 | `condition`, `condition_code` | `shortText`, `longText` (+ `icon`, `image`) | codes: `sun`, `partly_cloudy`, `cloudy`, `light_rain`, `heavy_rain`, `light_snow`, `heavy_snow`, `rain_and_snow`, `unknown` |
-| `uv_index`, `precipitation` (chance, %), `humidity` (%) | `numericValue`, `shortText` | **Next release:** `uv_index` is the hour's, not today's peak |
+| `uv_index`, `precipitation` (chance, %), `humidity` (%) | `numericValue`, `shortText` | **2.1.0:** `uv_index` is the hour's, not today's peak |
 | `wind_speed` (`m/s`, `km/h`, `mph` or `knots`), `wind_direction` (degrees it's from) | `numericValue` | |
 | `utc_offset` (minutes east of UTC) | `numericValue` | |
 | `sunrise`, `sunset` | `timestamp` | today's |
 | `hourly_temperature`, `hourly_condition`, `hourly_condition_code` | `series` | |
-| `hourly_precipitation` (chance, %), `hourly_precipitation_amount` (mm) | `series` | **Next release** |
+| `hourly_precipitation` (chance, %), `hourly_precipitation_amount` (mm) | `series` | **2.1.0** |
 | `daily_high`, `daily_low`, `daily_condition`, `daily_condition_code`, `daily_precipitation`, `daily_sunrise`, `daily_sunset` | `series` (`timestamp` for the sun) | |
 
 The built-in weather plugin serves all of these, from whichever provider the user chose.
@@ -174,8 +174,17 @@ can be opened on the watch (plugin-only apps are left out), with the app's uuid 
 `instanceId` as well as `uuid`, so a tile showing an app can open it.
 
 The built-in Music plugin (Android) has five actions, all needing `ControlMusic`: `set_playing`
-(`{ on }`), `next_track`, `previous_track`, and (**Next release**) `volume_up` and `volume_down`,
+(`{ on }`), `next_track`, `previous_track`, and (**2.3.0**) `volume_up` and `volume_down`,
 which each change the volume by one step.
+
+The built-in Notifications plugin (Android) splits the notification shade in two, both needing
+`Notifications`, one instance per notification, newest first:
+
+- `notifications/notification`: ordinary notifications, with `name` (the title), `body`, `app`,
+  `package` and `app_icon`.
+- `notifications/ongoing` (**2.3.0**): ongoing ones, such as a download or navigation. These also
+  have `sub_text`, `large_icon` (`image`) and `progress` (a `numericValue` with a range, and a
+  percentage as `shortText`), each only when the notification has one.
 
 ### Shapes
 
@@ -373,6 +382,9 @@ user a notification and a card in the Pebble app (**1.18.0.1:** an optional perm
 once your app uses it). Until they answer, it fails with `PERMISSION_DENIED` (a blocked `fetch`
 rejects with a `NotAllowedError`), possibly after a few seconds. Try again later rather than
 treating it as permanent.
+
+**2.3.0:** when an update stops declaring a permission, the user's answer for it is
+dropped.
 
 Users can change any permission on the app's page (or its settings page's title bar), and choose
 in settings when apps have to ask. Their answers follow their account to other phones, and apps
@@ -613,7 +625,7 @@ Add a `plugin` block to the `pebble` section of `package.json`:
 A plugin only runs when it's needed: for a subscription, an action, or while its settings page is
 open. It doesn't stay running in the background. While an app is subscribed, the plugin is called
 regularly for fresh data (currently every `suggestedRefreshIntervalSec`, but this may change).
-**Next release:** `request.first` is `true` on a subscription's first request, and missing on
+**2.1.0:** `request.first` is `true` on a subscription's first request, and missing on
 refreshes, so you can answer quickly when an app opens (with a cached location, say) and do the
 slower work on the next one.
 
@@ -708,6 +720,9 @@ itself, or one that already reads it.
 - **`Pebble.insertTimelinePin(pin)`** and **`Pebble.deleteTimelinePin(id)`**, as in PKJS, with the [pin JSON](/guides/pebble-timeline/pin-structure/). A pin's
   `createNotification` is shown when it's first inserted, and its `updateNotification` when a later
   insert changes it. Pins need `Timeline`; their notifications need `ShowNotifications` too.
+  **2.3.0:** a pin and its reminders can use your app's own
+  [published icons](/guides/pebble-timeline/pin-structure/#pin-icons) (`app://images/<name>`), but
+  its notifications can't.
 - **`Pebble.showNotification({ layout, actions? })`** to show a notification on
   the watch, with the same `layout` as a pin's (`type` is `genericNotification` or
   `commNotification`). Needs `ShowNotifications`.
@@ -860,13 +875,38 @@ We're planning:
 
 Changes to plugins, permissions and settings pages in each version of the mobile app.
 
-**Next release**
+**2.3.0**
+
+- The Notifications plugin's `notifications/ongoing` source, with `progress`, `sub_text` and
+  `large_icon` (Android).
+- The Music plugin has `volume_up` and `volume_down` actions (Android).
+- `calendar/event` leaves out declined events unless the user's calendar settings show them.
+- Timeline pins and reminders can use the app's own icons (`app://images/<name>`).
+- An update that stops declaring a permission drops the user's answer for it.
+- Fixed a request header spelled `content-type` (not `Content-Type`) sometimes being sent twice on Android.
+
+**2.2.0.1**
+
+- A response header sent more than once has all its values, joined with `, `,
+  instead of only the last.
+
+**2.1.1**
+
+- Fixed `Pebble.refreshSources` being ignored when called while the plugin was handling a request.
+
+**2.1.0**
 
 - `weather/location` `uv_index` is the UV index for the hour the forecast was fetched, not today's peak.
 - `weather/location` has `hourly_precipitation` (each hour's chance of rain, %) and
   `hourly_precipitation_amount` (mm). A weather provider plugin's are sent to the watch.
 - A source request has `first: true` on a subscription's first request ([Writing a plugin](#writing-a-plugin)).
-- The Music plugin has `volume_up` and `volume_down` actions (Android).
+- PKJS and its plugin see each other's `localStorage` changes straight away on Android, and PKJS no
+  longer overwrites the plugin's when it closes.
+- The settings page of an app with a plugin opens without a connected watch.
+- A permission request's notification stays for a few minutes after the app stops.
+- Sideloading a pbw with a changed `plugin` block takes effect without changing its version.
+- On iOS, using a picked folder that has since been deleted fails with a
+  `NotFoundError`.
 
 **2.0.0**
 

@@ -15,7 +15,7 @@
  limitations under the License.
 -->
 
-<html>
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
@@ -25,8 +25,11 @@
   <meta property="og:title" content="{% if page.title %}{{ page.title }}{% else %}{{ site.title }}{% endif %}" />
   <meta property="og:url" content="{{ page.url | absolute_url }}" />
   {% capture description %}{% if page.description %}{{ page.description }}{% elsif page.excerpt %}{{ page.excerpt }}{% elsif page.content %}{{ page.content }}{% else %}{{ site.description }}{% endif %}{% endcapture %}
-  <meta property="og:description" content="{{ description | strip_html | truncate: 200 }}" />
-  <meta name="description" content="{{ description | strip_html | truncate: 200 }}">
+  {% comment %}page.content is the page's source, so an HTML page's can hold unrendered Liquid.{% endcomment %}
+  {% assign description = description | strip_html | truncate: 200 %}
+  {% if description contains '{{' or description contains '{%' %}{% assign description = site.description %}{% endif %}
+  <meta property="og:description" content="{{ description }}" />
+  <meta name="description" content="{{ description }}">
   {% if page.author %}
   <meta property="og:type" content="article" />
   <meta property="article:published_time" content="{{ page.date | date_to_xmlschema }}" />

@@ -35,8 +35,6 @@ libs:
     path: /js/libs/tether.js
   - name: select
     path: /js/libs/select.js
-  - name: algoliasearch
-    path: /js/libs/algoliasearch.js
   - name: query-string
     path: /js/libs/query-string.js
   - name: mmenu

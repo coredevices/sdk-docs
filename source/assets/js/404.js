@@ -26,16 +26,6 @@ var search = new Search({
     prefix: '{{ site.meili_prefix }}',
     limit: 2,
     strategy: 'firstWords'
-  },
-  appId: '{{ site.algolia_app_id }}',
-  apiKey: '{{ site.algolia_search_key }}',
-  prefix: '{{ site.algolia_prefix }}',
-  options: {
-    hitsPerPage: 2,
-    getRankingInfo: true,
-    distinct: true,
-    removeWordsIfNoResults: 'firstWords',
-    analytics: false
   }
 });
 

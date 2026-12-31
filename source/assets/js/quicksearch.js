@@ -34,14 +34,6 @@
       key: '{{ site.meili_search_key }}',
       prefix: '{{ site.meili_prefix }}',
       limit: 8
-    },
-    appId: '{{ site.algolia_app_id }}',
-    apiKey: '{{ site.algolia_search_key }}',
-    prefix: '{{ site.algolia_prefix }}',
-    options: {
-      hitsPerPage: 8,
-      getRankingInfo: true,
-      distinct: true
     }
   });
   search.on('results', showResults);

@@ -78,27 +78,3 @@ MEILI_WRITE_KEY=
 MEILI_SEARCH_KEY=
 MEILI_PREFIX=sdkdocs-
 ```
-
-## ALGOLIA_*
-
-Algolia is kept as the browser's fallback when Meilisearch fails, so the
-build writes both.
-
-The site search is powered by [Algolia](https://algolia.com). There are four
-environment variables that are required to turn on indexing at build time and
-also correctly setup the client JS for searching. The production and staging
-values can be found on our Algolia account.
-
-If you do not work for Pebble, or don't care about testing the indexing, then
-omit these values from the environment (or `.env` file) to disable Algolia.
-
-The `ALGOLIA_PREFIX` value is extremely important. Make sure you set it if you
-are enabling Algolia support on the site, and check that it matches the scoped
-search key.
-
-```
-ALGOLIA_APP_ID=
-ALGOLIA_API_KEY=
-ALGOLIA_SEARCH_KEY=
-ALGOLIA_PREFIX=
-```

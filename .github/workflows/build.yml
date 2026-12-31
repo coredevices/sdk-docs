@@ -280,10 +280,6 @@ jobs:
           HTTPS_URL: https://developer.repebble.com
           JEKYLL_ENV: production
           DOCS_URL: /tmp/docs/
-          ALGOLIA_APP_ID: ${{ github.event_name != 'pull_request' && secrets.ALGOLIA_APP_ID || '' }}
-          ALGOLIA_API_KEY: ${{ github.event_name != 'pull_request' && secrets.ALGOLIA_API_KEY || '' }}
-          ALGOLIA_SEARCH_KEY: ${{ github.event_name != 'pull_request' && secrets.ALGOLIA_SEARCH_KEY || '' }}
-          ALGOLIA_PREFIX: developer-repebble-com-prod-
           # Site search (pebble-cluster appsearch Meilisearch). URL, search
           # key and prefix are public; only the write key is a secret.
           MEILI_URL: https://appsearch.cluster.repebble.com/meili
@@ -346,7 +342,6 @@ jobs:
           HTTPS_URL: https://developer.repebble.com
           JEKYLL_ENV: production
           DOCS_URL: /tmp/docs/
-          ALGOLIA_PREFIX: developer-repebble-com-prod-
       - name: Build the comparison site
         if: github.event_name == 'pull_request'
         run: python3 scripts/compare_builds.py --old baseline/__public__ --new __public__ --static site-compare

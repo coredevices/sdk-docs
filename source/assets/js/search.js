@@ -48,23 +48,17 @@ function processResult(result) {
   }
 }
 
-// Meilisearch (config.meili) answers; Algolia is the fallback when it fails.
 function Search(config) {
   if (config.meili && config.meili.url && config.meili.key && config.meili.prefix) {
     this.meili = config.meili;
   }
-  if (config.appId && config.apiKey && config.prefix) {
-    this.client = new AlgoliaSearch(config.appId, config.apiKey, { method: 'https' });
-    this.prefix = config.prefix;
-  }
-  if (!this.meili && !this.client) {
+  if (!this.meili) {
     console.warn("Search environment variables not configured - search disabled");
     return;
   }
 
   this.searchNumber = 0;
   this.lastQuery = null;
-  this.searchOptions = config.options;
 }
 
 heir.inherit(Search, EventEmitter);
@@ -116,7 +110,7 @@ Search.indexes = {
 };
 
 Search.prototype.search = function (query) {
-  if (!this.meili && !this.client) return;
+  if (!this.meili) return;
 
   if (query === this.lastQuery) {
     return;
@@ -129,26 +123,18 @@ Search.prototype.search = function (query) {
     this.emitEvent('clear');
     return;
   }
-  if (!this.meili) {
-    this.searchAlgolia(query, thisNumber);
-    return;
-  }
   this.searchMeili(query).then(function (results) {
     if (thisNumber === this.searchNumber) {
       this.emitEvent('results', [ results ]);
     }
   }.bind(this), function (err) {
-    if (thisNumber !== this.searchNumber) return;
-    console.warn('Meilisearch failed, using Algolia', err);
-    if (this.client) {
-      this.searchAlgolia(query, thisNumber);
-    } else if (thisNumber === this.searchNumber) {
+    if (thisNumber === this.searchNumber) {
       this.emitEvent('error', [ err ]);
     }
   }.bind(this));
 };
 
-// Results in the shape of Algolia's, keyed by index type, empty ones left out.
+// Results keyed by index type, empty ones left out.
 Search.prototype.searchMeili = function (query) {
   return Promise.resolve().then(function () {
     return this.searchMeiliNow(query);
@@ -170,9 +156,9 @@ function highlightedHtml(text) {
 Search.prototype.searchMeiliNow = function (query) {
   var meili = this.meili;
   var controller = new AbortController();
-  setTimeout(function () { controller.abort(); }, 2500);
+  setTimeout(function () { controller.abort(); }, 10000);
   var strategy = meili.strategy || 'all';
-  // Algolia's removeWordsIfNoResults 'firstWords': Meilisearch drops words
+  // 'firstWords' drops words from the start. Meilisearch only drops them
   // from the end, so reverse them (404 page: the last path segment matters).
   if (strategy === 'firstWords') {
     query = query.split(/\s+/).reverse().join(' ');
@@ -220,39 +206,11 @@ Search.prototype.searchMeiliNow = function (query) {
     });
     return results;
   };
-  // Every word must match, as with Algolia; only when nothing does are
+  // Every word must match; only when nothing does are
   // trailing words dropped ('last' does that from the start).
   return run(strategy).then(function (content) {
     var results = toResults(content);
     if (Object.keys(results).length || strategy === 'last') return results;
     return run('last').then(toResults);
   });
-};
-
-Search.prototype.searchAlgolia = function (query, thisNumber) {
-  this.client.startQueriesBatch();
-  Object.keys(Search.indexes).forEach(function (type) {
-    this.client.addQueryInBatch(this.prefix + type, query, this.searchOptions);
-  }.bind(this));
-  this.client.sendQueriesBatch(function (success, content) {
-    if (thisNumber !== this.searchNumber) {
-      return;
-    }
-    if (! success) {
-      this.emitEvent('error', [ new Error('Algolia responded with a failure event.') ]);
-      return;
-    }
-    if (! content.results) {
-      this.emitEvent('error', [ new Error('No results returned from Algolia.') ]);
-      return;
-    }
-    var results = {};
-    content.results.forEach(function (result) {
-      if (result.hits.length > 0) {
-        var index = result.index.replace(this.prefix, '');
-        results[index] = result;
-      }
-    }.bind(this));
-    this.emitEvent('results', [ results ]);
-  }.bind(this));
 };

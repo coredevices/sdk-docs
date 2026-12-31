@@ -14,7 +14,6 @@
 
 require 'htmlentities'
 require 'nokogiri'
-require 'algolia'
 require 'slugize'
 require 'dotenv'
 require 'securerandom'
@@ -23,7 +22,7 @@ require 'json'
 require 'net/http'
 
 module Jekyll
-  class GeneratorAlgolia < Generator
+  class GeneratorMeilisearch < Generator
     # Do this last so everything else has been processed already.
     priority :lowest
 
@@ -31,18 +30,14 @@ module Jekyll
       Dotenv.load
     end
 
-    # Records go to Meilisearch (the site's search, MEILI_*) and to Algolia
-    # (ALGOLIA_*, the browser's fallback); either can be left unconfigured.
+    # Writes the site's search records to Meilisearch; skipped unless MEILI_* is set.
     def generate(site)
       @site = site
-      algolia = get_config
       meili = meili_config
-      return if algolia.nil? && meili.nil?
+      return if meili.nil?
 
       @random_code = random_code
-      records = all_records
-      write_meili(meili, records) if meili
-      write_algolia(algolia, records) if algolia
+      write_meili(meili, all_records)
     end
 
     private
@@ -51,38 +46,8 @@ module Jekyll
       @site.config[var].nil? || @site.config[var].empty?
     end
 
-    def get_config
-      if env_var_defined?('algolia_app_id')
-        Jekyll.logger.warn(
-          'Config Warning:',
-          'You did not provide a ALGOLIA_APP_ID environment variable. Skipping search index generation.'
-        )
-        return nil
-      end
-      if env_var_defined?('algolia_api_key')
-        Jekyll.logger.warn(
-          'Config Warning:',
-          'You did not provide a ALGOLIA_API_KEY environment variable. Skipping search index generation.'
-        )
-        return nil
-      end
-      if env_var_defined?('algolia_prefix')
-        Jekyll.logger.warn(
-          'Config Warning:',
-          'You did not provide a ALGOLIA_PREFIX environment variable. Skipping search index generation.'
-        )
-        return nil
-      end
-
-      {
-        'app_id' => @site.config['algolia_app_id'],
-        'api_key' => @site.config['algolia_api_key'],
-        'prefix' => @site.config['algolia_prefix']
-      }
-    end
-
-    # [{ index: 'guides', body: {...} }, ...]; the index name gets each
-    # engine's prefix when written.
+    # [{ index: 'guides', body: {...} }, ...]; the index name gets the
+    # prefix when written.
     def all_records
       [].concat(generate_blog_posts,
                 generate_guides,
@@ -92,40 +57,8 @@ module Jekyll
                 generate_other).compact
     end
 
-    def write_algolia(config, records)
-      @prefix = config['prefix']
-      @client = Algolia::SearchClient.create(config['app_id'], config['api_key'])
-      setup_indexes
-      requests = records.map do |record|
-        Algolia::Search::MultipleBatchRequest.new(
-          action: 'addObject', index_name: "#{@prefix}#{record[:index]}", body: record[:body]
-        )
-      end
-      @client.multiple_batch(Algolia::Search::BatchParams.new(requests: requests))
-      delete_stale
-    end
-
-    # Records are added with this build's random code; anything left in an
-    # index with another code belongs to a page that no longer exists.
-    def delete_stale
-      @site.data['search_indexes'].each_key do |name|
-        @client.delete_by(
-          "#{@prefix}#{name}",
-          Algolia::Search::DeleteByParams.new(filters: "NOT randomCode:#{@random_code}")
-        )
-      end
-    end
-
     def random_code
       SecureRandom.hex
-    end
-
-    def setup_indexes
-      @site.data['search_indexes'].each do |name, properties|
-        unless properties['settings'].nil?
-          @client.set_settings("#{@prefix}#{name}", Algolia::Search::IndexSettings.new(properties['settings']))
-        end
-      end
     end
 
     def generate_documentation

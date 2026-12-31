@@ -46,7 +46,7 @@ module Jekyll
 
       self.process(@name)
       self.read_yaml(File.join(base, '_layouts'), 'utils/redirect_permanent.html')
-      self.data['path'] = '/' + File.join(dir, tag[0].slugize) + '/'
+      self.data['redirect_to'] = '/' + File.join(dir, tag[0].slugize) + '/'
     end
 
   end

@@ -32,6 +32,11 @@ module Jekyll
       # Generate redirects for the old URLs under the /developer.pebble.com/ subpath to new, subpath-less location
       site.pages.dup.reject { |page| page.url.start_with?('/assets/') }.each(&method(:create_old_path_redirect))
       site.collections.flat_map { |collection| collection[1].docs }.each(&method(:create_old_path_redirect))
+
+      # Leave redirects out of sitemap.xml, which should list only the pages they lead to
+      (site.pages + site.documents).each do |page|
+        page.data['sitemap'] = false if page.data['redirect_to']
+      end
     end
 
     private

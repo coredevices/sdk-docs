@@ -35,13 +35,18 @@ milliseconds — pass `Date` objects or millisecond timestamps.
 
 ## Reading Current Values
 
-`Health.metric.get()` returns the current (today's) value of a metric:
+`Health.metric.get()` returns the value of a metric at this moment. Use it for heart rate:
 
 ```js
 import Health from "pebble/health";
 
-console.log(`Steps today: ${Health.metric.get("step count")}`);
 console.log(`Heart rate: ${Health.metric.get("heart rate")} BPM`);
+```
+
+Steps, distance, calories, sleep and active seconds are running totals, so `get()` returns 0 for them. Read today's total with `query()`:
+
+```js
+console.log(`Steps today: ${Health.metric.query({ metric: "step count" })}`);
 ```
 
 | Metric | Description |

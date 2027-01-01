@@ -734,6 +734,11 @@ itself, or one that already reads it.
   `replies: ["Yes", "No"]`) to ask the user for a reply by voice, emoji or a canned reply; it
   arrives in `args.text`.
 - **`console.log`** shows up in `pebble logs`, beside your app's PKJS logs.
+- **No timers.** You don't need a timer to time out a `fetch`. A source or action request that
+  isn't answered within 20 seconds fails with `TIMEOUT`. Settings page messages have a longer
+  timeout. On phones, `setTimeout`, `setInterval`, `clearTimeout`, `clearInterval` and
+  `requestAnimationFrame` don't work, even if they do in the emulator. For regular updates,
+  set `suggestedRefreshIntervalSec`.
 - Nothing else: unlike PKJS, a plugin has no WebView APIs.
 
 Return every property and shape you can; text shapes cost nothing once you have the data, and the

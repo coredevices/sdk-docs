@@ -47,7 +47,7 @@ To begin creating this watchface, we will be using the
 [source code](https://gist.github.com/C-D-Lewis/a911f0b053260f209390) from the 
 last post as a starting point, which you can import into 
 [CloudPebble]({{site.links.cloudpebble}}) as a new project 
-[here](https://cloudpebble.net/ide/gist/a911f0b053260f209390). 
+[here](https://cloudpebble.repebble.com/ide/gist/a911f0b053260f209390). 
 
 As you may have noticed, the current watchapp is started from the Pebble main
 menu, and not on the watchface carousel like other watchfaces. To change this,
@@ -227,7 +227,7 @@ use ``Timer``s and ``Animation``s to make it even better!
 Just like last time, the full source code file can be found 
 [here](https://gist.github.com/C-D-Lewis/17eb11ab355950595ca2) and directly 
 imported into CloudPebble 
-[as a new project](https://cloudpebble.net/ide/gist/17eb11ab355950595ca2). If 
+[as a new project](https://cloudpebble.repebble.com/ide/gist/17eb11ab355950595ca2). If 
 your code doesn't compile, have a look at this and see where you may have gone 
 wrong. 
 

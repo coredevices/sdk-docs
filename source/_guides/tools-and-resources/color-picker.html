@@ -14,10 +14,10 @@
 # limitations under the License.
 
 layout: guides/wide
-title: Color Picker Tool
+title: Pebble Color Picker
 description: |
-  Preview all the colors available on Pebble with the associated SDK contants
-  and HTML codes.
+  Find any of the 64 Pebble colors on an interactive map or in a table, with its
+  SDK constant, hex code and RGB values.
 guide_group: tools-and-resources
 order: 5
 scripts:
@@ -26,8 +26,9 @@ scripts:
   - tools/color-mapping-sunlight
 ---
 <p>
-  Click a hexagon in the color map to see its SDK constant and how to use
-  it in your Pebble app.
+  Color Pebble watches can show 64 colors. Click one on the map to get its SDK
+  constant and sample code, or look it up in the <a href="#all-64-colors">table</a>
+  below.
 </p>
 <div class="row">
   <div class="col-m-6">
@@ -88,4 +89,30 @@ scripts:
       </p>
     </div>
   </div>
+</div>
+<h2 id="all-64-colors" class="anchor">All 64 Pebble colors</h2>
+<p>
+  Use the constant in your C code, for example
+  <code>window_set_background_color(window, GColorOxfordBlue)</code>. The full
+  list is also in the
+  <a href="/docs/c/Graphics/Graphics_Types/Color_Definitions/">Color Definitions</a>
+  reference.
+</p>
+<div style="overflow-x: auto;">
+  <table>
+    <thead>
+      <tr><th>Color</th><th>Name</th><th>SDK constant</th><th>Hex</th><th>RGB</th></tr>
+    </thead>
+    <tbody>
+      {% for color in site.data.colors %}
+      <tr>
+        <td><span style="display: inline-block; width: 2em; height: 1.2em; border: 1px solid #999; background-color: {{ color.hex }};"></span></td>
+        <td>{{ color.name }}</td>
+        <td><code>{{ color.constant }}</code></td>
+        <td><code>{{ color.hex }}</code></td>
+        <td>{{ color.rgb }}</td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
 </div>

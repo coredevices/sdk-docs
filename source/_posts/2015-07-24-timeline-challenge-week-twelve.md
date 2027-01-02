@@ -8,7 +8,7 @@ tags:
 Since we announced the Pebble timeline, getting timeline pins about your favorite 
 TV shows has been a much requested use case. Now, with the 12th and final winner 
 of the timeline challenge, you can! With 
-[TV Shows](https://apps.getpebble.com/en_US/application/55a461f5c12bc1287100007c), 
+[TV Shows](https://web.archive.org/web/20161207155501/https://apps.getpebble.com/en_US/application/55a461f5c12bc1287100007c), 
 get timeline pins and notifications from up to 25 shows.
 
 
@@ -95,7 +95,7 @@ Philipp actually came up with the idea after brainstorming long and hard. We
 first discussed an app for managing your water consumption and reminding you to 
 drink water throughout the day (another idea of Philipp’s). Luckily enough we 
 had a more suitable idea for us and soon thereafter found out that 
-[8-A-Day](https://apps.getpebble.com/en_US/application/5544c004946ce2b650000037) 
+[8-A-Day](https://apps.repebble.com/8-a-day_5544c004946ce2b650000037) 
 won with exactly the same idea (by the way - congrats to them on their win!).
 
 **Could you give us a few details about the creation of TV Guide? 

@@ -38,9 +38,9 @@ A number of polished Pebble apps came out of PennApps, a feat made particularly 
 
 Built by Evan, [@matthalefi](http://twitter.com/matthalefi), [@jkiske](http://twitter.com/jkiske) and [@kevindcon](http://twitter.com/kevindcon)
 
-[![](http://pblweb.com/badge/530db564ae03dcd9cf00024d/white/medium/)](https://apps.getpebble.com/applications/530db564ae03dcd9cf00024d)
+[![](http://pblweb.com/badge/530db564ae03dcd9cf00024d/white/medium/)](https://apps.repebble.com/soberup_530db564ae03dcd9cf00024d)
 
-[Sober Up](https://apps.getpebble.com/applications/530db564ae03dcd9cf00024d/) won the Best Wearable Hack by helping Pebble wearers keep track of their beverage consumption. Given your weight and gender, SoberUp estimates your BAC to help make drivers make responsible decisions when and whether to drive home.
+[Sober Up](https://apps.repebble.com/soberup_530db564ae03dcd9cf00024d) won the Best Wearable Hack by helping Pebble wearers keep track of their beverage consumption. Given your weight and gender, SoberUp estimates your BAC to help make drivers make responsible decisions when and whether to drive home.
 
 ![](/images/blog/soberup.png)
 
@@ -56,7 +56,7 @@ Built by [@MarcoChiangTW](http://twitter.com/MarcoChiangTW), [@stanzheng](http:/
 Unlock your phone with a shake of your wrist with Gestice, an app that correlates the accelerometer of your Pebble and your Android phone as a sort of secret handshake. As a bonus, depending on the direction in which you shake your phone, a different app comes up when you open.
 
 
-#### [Pebblin](https://apps.getpebble.com/applications/532b66bcda514ee90000001d/), the Pebble violin.
+#### [Pebblin](https://apps.repebble.com/pebblin_532b66bcda514ee90000001d), the Pebble violin.
 
 Built by [@rbtying](http://twitter.com/rbtying), [@aditya_majumdar](http://twitter.com/aditya_majumdar), [@a2linx](http://twitter.com/a2linx) and Kevin.
 
@@ -64,7 +64,7 @@ Built by [@rbtying](http://twitter.com/rbtying), [@aditya_majumdar](http://twitt
 
 Pebblin lets users simulate playing a violin, using their phone as the body and the Pebble as the bow.
 
-[![Pebblin on the Appstore](http://pblweb.com/badge/532b66bcda514ee90000001d/white/medium/)](https://apps.getpebble.com/applications/532b66bcda514ee90000001d)
+[![Pebblin on the Appstore](http://pblweb.com/badge/532b66bcda514ee90000001d/white/medium/)](https://apps.repebble.com/pebblin_532b66bcda514ee90000001d)
 [![Android app on Google Play](https://developer.android.com/images/brand/en_app_rgb_wo_60.png)](https://play.google.com/store/apps/details?id=com.lynbrook.pebblin)
 
 #### [Pebble Messaging Service](http://pennapps2014s.challengepost.com/submissions/20853-pebble-messaging-service)
@@ -110,7 +110,7 @@ Built by [@Drunkingo](http://twitter.com/Drunkingo), [@schmitzoide](http://twitt
 
 Play a real world conquest game with Conquistdor by claiming areas for your team (before the other team does the same).  Quite a complicated application for just 40 hours!
 
-#### [Pebmo](https://apps.getpebble.com/applications/530d45b3ae03dcd9cf000087/) and [VenMoMoney](http://www.venmomoneymoproblems.com/)
+#### [Pebmo](https://apps.repebble.com/pebmo_530d45b3ae03dcd9cf000087) and [VenMoMoney](http://www.venmomoneymoproblems.com/)
 
 Pebmo built by [@andyveloper](http://twitter.com/andyveloper), VenMoMoney built by [@kt_seagull](http://twitter.com/kt_seagull), [@_ankushg](http://twitter.com/_ankushg), [@carolynz](http://twitter.com/carolynz) and Qui.
 
@@ -121,6 +121,6 @@ Pebmo built by [@andyveloper](http://twitter.com/andyveloper), VenMoMoney built 
 
 There are now not one but two (count 'em) unofficial [Venmo](http://venmo/com) clients for Pebble, allowing users to easily send money to friends nearby, and (in VenMoMoney's case) approve requests for money right on the Pebble.
 
-[![](http://pblweb.com/badge/530d45b3ae03dcd9cf000087/white/medium/)](https://apps.getpebble.com/applications/530d45b3ae03dcd9cf000087)
+[![](http://pblweb.com/badge/530d45b3ae03dcd9cf000087/white/medium/)](https://apps.repebble.com/pebmo_530d45b3ae03dcd9cf000087)
 
 Thanks again for having us at PennApps!  Hope to see many of you at our next events this season, [HackDuke](http://www.hackduke.com) and [Hack Illinois](http://www.hackillinois.org/).

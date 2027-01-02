@@ -90,7 +90,7 @@ We are also happy to announce that we will start tweeting developer news on <a h
 
 Feel free to discuss this update here or in the forums!
 
-[pebble-1.12]: https://forums.getpebble.com/discussion/6222/announcing-pebbleos-v1-12-firmware-release-notes/1
+[pebble-1.12]: https://web.archive.org/web/20150919040953/http://forums.getpebble.com/discussion/6222/announcing-pebbleos-v1-12-firmware-release-notes/1
 [sdk-download]: /sdk/download
 [sdk-install]: /sdk/
 [libpebble]: {{ site.links.libpebble }}

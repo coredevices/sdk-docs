@@ -45,4 +45,4 @@ Have you already submitted your app? Or are you about to submit? Here is a quick
 
 * We will have a [Pebble Virtual Lab](http://pebbledev-virtuallab-20140131.eventbrite.com) session next Friday from 2PM to 5PM PST. This is a great opportunity for you to ask all of your burning questions!
 
-* The [developer forums](https://forums.getpebble.com/categories/developer-discussion) are the best place to get assistance. You can also [contact us](/contact) if you can't find an answer on the forums.
+* The [developer forums](https://forum.repebble.com/c/developers-ask-questions-and-get-help/7) are the best place to get assistance. You can also [contact us](/contact) if you can't find an answer on the forums.

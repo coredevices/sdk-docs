@@ -25,10 +25,10 @@ If you already completed the form, you will be receiving an update automatically
 
 ####Help us continue to improve Pebble 2.0!
 We opened several threads on the forums in November to help you report bugs or issues. Please continue to report anything suspicious in these specific threads to guarantee that we see them quickly.  
-  * [Feedback on Pebble 2.0 User Experience](https://forums.getpebble.com/discussion/8533/pebble-2-0-beta-feedback-on-user-experience)  
-  * [Feedback on Pebble 2.0 JavaScript APIs](https://forums.getpebble.com/discussion/8531/pebble-2-0-beta-feedbacks-on-pebblekit-javascript)  
-  * [Feedback on Pebble 2.0 DataLogging API](https://forums.getpebble.com/discussion/8532/pebble-2-0-beta-feedback-on-datalogging)  
-  * [Feedback on Pebble 2.0 AppMessage](https://forums.getpebble.com/discussion/8534/pebble-2-0-beta-feedback-on-appmessage)  
+  * [Feedback on Pebble 2.0 User Experience](https://web.archive.org/web/20131124083916/http://forums.getpebble.com:80/discussion/8533/pebble-2-0-beta-feedback-on-user-experience)  
+  * Feedback on Pebble 2.0 JavaScript APIs  
+  * Feedback on Pebble 2.0 DataLogging API  
+  * [Feedback on Pebble 2.0 AppMessage](https://web.archive.org/web/20150725010555/http://forums.getpebble.com:80/discussion/8534/pebble-2-0-beta-feedback-on-appmessage)  
 
 ####Still need a Pebble for development? 
 We're running the [#ifihadpebble challenge](/blog/2013/11/20/Win-A-Pebble/) until December 25th, so submit your app ideas for a chance to earn a free Pebble! We will also be announcing a number of developer challenges in the near future -- stay tuned to the [developer blog](/blog) for the latest news!
@@ -40,4 +40,4 @@ We've started hosting our [open (in-person) labs](/blog/2013/11/03/Developer-New
 If you're going to [CES](http://www.cesweb.org/) in January 2014, please do get in touch! We'd love to say hi and get you some Pebble goodies. We'll also be working hard the weekend before CES at the [AT&T Developer Summit Hackathon](https://devsummit.att.com/); stop by for a chance to hack on the Pebble and to win some amazing wearables prizes!
 
 ####Come work with us at Pebble!
-We're hiring like crazy right now and we'd love to have you come join us! Pebble is a fantastic place to work and there are countless opportunities for you to grow within the organization. Check out our [jobs page](https://www.getpebble.com/pages/jobs) for more details.
+We're hiring like crazy right now and we'd love to have you come join us! Pebble is a fantastic place to work and there are countless opportunities for you to grow within the organization. Check out our [jobs page](https://web.archive.org/web/20130924131912/http://getpebble.com/pages/jobs) for more details.

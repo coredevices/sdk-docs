@@ -7,7 +7,7 @@ banner: /images/blog/pokedex_collage.png
 ---
 
 Pokemon fans are going to love the 8th winner of the Pebble Timeline Challenge, 
-[Pokedex Challenge](https://apps.getpebble.com/en_US/application/5570838dddc5cc8060000012)!
+[Pokedex Challenge](https://apps.repebble.com/pokedex-challenge_5570838dddc5cc8060000012)!
 Have a blast catching the wild Pokemon as they appear in your timeline, and 
 become a champion by completing the Pokedex. 
 

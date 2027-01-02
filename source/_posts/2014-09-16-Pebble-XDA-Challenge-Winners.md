@@ -56,7 +56,7 @@ is for Pebble! Three buttons are just about right for this kind of game and it's
 almost as addicting as Cookie Clicker! There's no waiting for gas, no double currency,
 just a fair game designed to be fun and turbo to boot!
 
-Drag Racing can be found on the [Pebble appstore](https://apps.getpebble.com/applications/54033c6886b01c8c15000138).
+Drag Racing can be found on the [Pebble appstore](https://apps.repebble.com/drag-racing_54033c6886b01c8c15000138).
 Check out Drag Racing's [development thread](http://forum.xda-developers.com/pebble/pebble-development/competition-drag-racing-t2849592)
 and [Pebble app on Github](https://github.com/JohnyGQD/drag-racing-pebble) for the evolution of this awesome game!
 
@@ -91,7 +91,7 @@ the back button you can dismiss a notification (also dismissing it from your pho
 and by pressing the select button you can view additional pages and even trigger
 actions on the notification!
 
-PebbleWear can be found on the [Pebble appstore](https://apps.getpebble.com/applications/540a0aeb7c799eb18d000127) and [Google Play store](https://play.google.com/store/apps/details?id=com.richardgg.androidpls). Check out PebbleWear's [development
+PebbleWear can be found on the [Pebble appstore](https://apps.repebble.com/pwear-alpha-preview_540a0aeb7c799eb18d000127) and [Google Play store](https://play.google.com/store/apps/details?id=com.richardgg.androidpls). Check out PebbleWear's [development
 thread](http://forum.xda-developers.com/pebble/pebble-development/competition-pebble-wear-homescreen-t2848326),
 [Android app on Github](https://github.com/RichardGG/PebbleWearAndroid), and [Pebble app on Github](https://github.com/RichardGG/PebbleWearPebble) for the evolution of this really cool application.
 
@@ -125,7 +125,7 @@ currencies. You can read headlines from XDA, TechCrunch, Android Police or even 
 updated on your carrier or current IP! This IS an Android only app though,
 so tough luck iOS users!
 
-Geek The Time can be found on the [Pebble appstore](https://apps.getpebble.com/applications/53ff4974c20483149c000152) and
+Geek The Time can be found on the [Pebble appstore](https://apps.repebble.com/geek-the-time_53ff4974c20483149c000152) and
 [Google Play store](https://play.google.com/store/apps/details?id=com.sferadev.geekthetime.companion).
 Check out PebbleWear's [development thread](http://forum.xda-developers.com/pebble/pebble-development/xda-challenge-geek-time-t2846738),
 [Android app on Github](https://github.com/SferaDev/GeekDaTimeCompanion),

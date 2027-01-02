@@ -40,12 +40,12 @@ We're proud to announce that more and more developers are creating apps and solu
 #####[Download the new SDK](/sdk/download/)  
 #####[Get started with the guides](/guides/)  
 #####[Browse the APIs](/docs/)  
-#####[Find answers to your questions](https://forums.getpebble.com/categories/developer-discussion)  
+#####[Find answers to your questions](https://forum.repebble.com/c/developers-ask-questions-and-get-help/7)  
 
 Not a developer? Don’t worry, this is a beta release that anyone can opt to download and try. We’ll also be pushing out the release as an over-the-air update to all users later this year.
 
-We hope you will enjoy these new tools that we have added to the SDK, as well as the improvements we've made to notifications by [incorporating ANCS and BTLE on iOS and Android devices](https://blog.getpebble.com/2013/11/06/introducing-ios-7-notifications-and-pebble-sdk-2-0/). As always, if you have any questions on how to use the SDK, please [contact us](/contact).
+We hope you will enjoy these new tools that we have added to the SDK, as well as the improvements we've made to notifications by [incorporating ANCS and BTLE on iOS and Android devices](https://web.archive.org/web/20161207162645/https://blog.getpebble.com/2013/11/06/introducing-ios-7-notifications-and-pebble-sdk-2-0/). As always, if you have any questions on how to use the SDK, please [contact us](/contact).
 
-Missed the livestream? You can still view the [recording](https://www.getpebble.com/live) or peruse the [slides](http://www.slideshare.net/CherieWilliams1/pebble-sdk2betalaunch)
+Missed the livestream? You can still view the recording or peruse the [slides](http://www.slideshare.net/CherieWilliams1/pebble-sdk2betalaunch)
 
 Stay up-to-date with the latest Pebble developer news with [RSS](/atom.xml)!

@@ -6,7 +6,7 @@ tags:
 image: /images/blog/authors/kiezelpay.png
 ---
 
-*This is a guest blog post from [Kiezel's](https://www.kiezelwatchfaces.com/) Kristof (in Belgium) and Jaron (in the US), who recently opened their KiezelPay payments platform to all Pebble developers! We're super excited to see how it will be used and adopted! You can find a list of KiezelPay Powered [watchapps](https://apps.getpebble.com/en_US/collection/kiezelpay/watchapps) and [watchfaces](https://apps.getpebble.com/en_US/collection/kiezelpay/watchfaces) in Pebble's appstore.*
+*This is a guest blog post from [Kiezel's](https://www.kiezelwatchfaces.com/) Kristof (in Belgium) and Jaron (in the US), who recently opened their KiezelPay payments platform to all Pebble developers! We're super excited to see how it will be used and adopted! You can find a list of KiezelPay Powered [watchapps](https://web.archive.org/web/20161207155351/https://apps.getpebble.com/en_US/collection/kiezelpay/watchapps) and [watchfaces](https://web.archive.org/web/20161207155342/https://apps.getpebble.com/en_US/collection/kiezelpay/watchfaces) in Pebble's appstore.*
 
 [KiezelPay](https://kiezelpay.com) was designed to help developers sell their apps and watchfaces for the Pebble smartwatch as easily, securely, and globally as possible. We learned a lot when we created a payment system for our Kiezel Watchfaces, and we wanted to improve that system and open it to all developers!
 
@@ -20,7 +20,7 @@ As a team we felt that bringing a solid payment system to the Pebble ecosystem w
 
 KiezelPay apps have 3 possible statuses - unlicensed, trial, and licensed.
 
-When the app is compiled with the trial setting enabled, it will check its status on our server as soon as the KiezelPay library is initialized for the first time after a clean install - otherwise, the app will check its status when told to do so by the developer (e.g. [PinyWings](http://apps.getpebble.com/en_US/application/54e69569ad38b6399f000017) checks for the app's status after the first level, allowing users to play the first level before purchasing the game).
+When the app is compiled with the trial setting enabled, it will check its status on our server as soon as the KiezelPay library is initialized for the first time after a clean install - otherwise, the app will check its status when told to do so by the developer (e.g. [PinyWings](https://apps.repebble.com/pinywings_54e69569ad38b6399f000017) checks for the app's status after the first level, allowing users to play the first level before purchasing the game).
 
 [![KiezelPay Flow](/images/blog/2016-04-05-kiezelpay/kiezelpay.png)](/assets/images/blog/2016-04-05-kiezelpay/kiezelpay.png)
 

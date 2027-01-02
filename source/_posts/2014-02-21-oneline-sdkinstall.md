@@ -19,7 +19,7 @@ in your terminal. Of course, the [manual install guide](/sdk/install/mac/) for O
 ### Caveats
 The Pebble SDK requires Python 2.7, as well as OS X 10.6 or later (10.8 or later is recommended). Support for automatic installation on linux distributions is on our roadmap as well.
 
-Try out the one-line SDK install and let us know if you run into any issues by posting on the [SDK Installation Forum](https://forums.getpebble.com/categories/sdk-install) or [contacting us](/contact).
+Try out the one-line SDK install and let us know if you run into any issues by posting on the [SDK Installation Forum](https://forum.repebble.com/c/developers-ask-questions-and-get-help/7) or [contacting us](/contact).
 
 #### Note
 > As part of the change, we now install our python dependencies through virtualenv rather than globally on your system, which should reduce the number of issues during installation.

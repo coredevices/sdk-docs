@@ -9,7 +9,7 @@ banner: /images/blog/flightsbanner.png
 We've all been there at some point: you've just sprinted through the airport, 
 rushed through security, and ended up breathless at your gate just to find out 
 that your flight has been delayed for two hours. Well, with 
-[Flights](https://apps.getpebble.com/en_US/application/555a8efcae067d58f800004d)
+[Flights](https://apps.repebble.com/travel_555a8efcae067d58f800004d)
 on your wrist, you'll never miss another flight notification again! 
 
 

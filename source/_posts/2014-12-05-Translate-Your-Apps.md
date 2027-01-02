@@ -114,7 +114,7 @@ see something you think should be included, let us know!
 
 * Want to see live solar flares from your wrist? Well, now you can with Adam
   Fourney's 
-  [Sunshine watchface](https://forums.getpebble.com/discussion/18279/watch-face-ios-and-android-sunshine-observe-solar-flares-on-your-watch). 
+  [Sunshine watchface](https://web.archive.org/web/20141124075606/http://forums.getpebble.com:80/discussion/18279/watch-face-ios-and-android-sunshine-observe-solar-flares-on-your-watch). 
   Images are taken from the SOHO spacecraft in orbit around the sun!
 
 # Upcoming Events

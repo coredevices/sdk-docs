@@ -70,7 +70,7 @@ the next steps.
 ###Step 2 - CloudPebble
 
 If you haven’t done so already, sign up for a Pebble developer account:
-(https://auth.getpebble.com//users/sign_up). Also make sure you have the Pebble
+(https://web.archive.org/web/20161207162513/https://auth.getpebble.com/users/sign_up). Also make sure you have the Pebble
 app installed on your phone, your Pebble smart watch is paired with your phone,
 and Pebble developer mode is enabled. (/2
 /getting-started/developer-connection/)

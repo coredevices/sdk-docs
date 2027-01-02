@@ -8,7 +8,7 @@ tags:
 With summer in full swing, we're all itching to get to the beach. Use the 9th 
 winner of the Pebble Timeline Challenge to find the best waves to sail, surf, or 
 ride! Keep track of the local tides with 
-[Tideline](http://apps.getpebble.com/en_US/application/552e04460835235bf50000b7) 
+[Tideline](https://apps.repebble.com/tideline_552e04460835235bf50000b7) 
 and make sure your sandcastles are never swept away again.
 
 

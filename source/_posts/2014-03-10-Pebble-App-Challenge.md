@@ -9,7 +9,7 @@ header: /images/blog/pebble-app-challenge.png
 
 Dear Developers,
 
-We are celebrating the [launch of the Pebble appstore on Android](https://blog.getpebble.com/2014/03/07/the-pebble-appstore-now-with-android-support-and-more-partners/) by announcing the **Pebble App Challenge**, featuring a $5000 grand prize for the first place app developer(s) and a Pebble Steel for each of the Top 16 finalists.
+We are celebrating the [launch of the Pebble appstore on Android](https://web.archive.org/web/20161207155431/https://blog.getpebble.com/2014/03/07/the-pebble-appstore-now-with-android-support-and-more-partners/) by announcing the **Pebble App Challenge**, featuring a $5000 grand prize for the first place app developer(s) and a Pebble Steel for each of the Top 16 finalists.
 
 The Pebble App Challenge starts today. [Enter your Pebble application(s) in the challenge now!](http://pebble.challengepost.com/)
 
@@ -44,6 +44,6 @@ Answers to a few common questions:
    Yes you can. We would recommend making it free during the contest to increase your chance of success.
 
 
-More details is available on the [Pebble App Challenge site](http://pebble.challengepost.com). As always feel free to ask more questions here in the comments, on [our forums](https://forums.getpebble.com/categories/developer-discussion) and to [@pebbledev](https://twitter.com/pebbledev)
+More details is available on the [Pebble App Challenge site](http://pebble.challengepost.com). As always feel free to ask more questions here in the comments, on [our forums](https://forum.repebble.com/c/developers-ask-questions-and-get-help/7) and to [@pebbledev](https://twitter.com/pebbledev)
 
 Cheers!

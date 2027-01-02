@@ -37,13 +37,13 @@ Stuart Harrell, software engineer at Pebble, gives a talk about battery life and
 ###Awards
 
 ######Most <3 watchapp in appstore
-Robert Hesse for [Smartwatch+](https://apps.getpebble.com/applications/52f0573d1ac7949119001518)
+Robert Hesse for Smartwatch+
 
 ######Most <3 watchface in appstore
-Daniel Rodríguez Ríncon for [YWeather](https://apps.getpebble.com/applications/52cc44e045ffdd31dd000180)
+Daniel Rodríguez Ríncon for [YWeather](https://apps.repebble.com/yweather_52cc44e045ffdd31dd000180)
 
 ######Rocks the Pebble Forums
-Jon Barlow ([orviwan](https://forums.getpebble.com/profile/7316/orviwan))
+Jon Barlow (orviwan)
 
 ######Robot Masterminds
 Winning Team: The Keggers (KEG, FlutterBot, Footbot)

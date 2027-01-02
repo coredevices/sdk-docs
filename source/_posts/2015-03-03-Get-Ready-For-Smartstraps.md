@@ -44,4 +44,4 @@ We will have an early access program to the smartstraps APIs for developers
 interested in them. Just 
 [drop your email into this form](http://eepurl.com/bfK91H) and we will contact 
 you when we are ready to share them. Until then you can also exchange ideas and
-[discuss smartstraps in the forums](https://forums.getpebble.com/categories/smartstraps).
+[discuss smartstraps in the forums](https://forum.repebble.com/c/developers-ask-questions-and-get-help/7).

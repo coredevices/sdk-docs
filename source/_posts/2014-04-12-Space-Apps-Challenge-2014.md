@@ -36,11 +36,11 @@ If you are just getting started with Pebble during Space Apps 2014, here are som
 
 Looking for inspiration? There are already some great Pebble apps for Space-fans:
 
-  * [Pebble Mars](https://apps.getpebble.com/applications/52cfaf1ef726c833ac000049/) ([source code](https://github.com/witoff/PebbleMars)) displays (almost) realtime pictures from Curiosity, as well as the current time on Mars.
+  * [Pebble Mars](https://apps.repebble.com/pebble-mars_52cfaf1ef726c833ac000049) ([source code](https://github.com/witoff/PebbleMars)) displays (almost) realtime pictures from Curiosity, as well as the current time on Mars.
 
 ![](/images/blog/spaceapps-pebblemars.png)
 
-  * [Pebble Sat](https://apps.getpebble.com/applications/52d396683e2e256b6c00001e/) ([source code](https://github.com/sarfata/pbsat)) automatically calculates and display the time of the next ISS pass over your current location. When the ISS is flying over, it also shows you where to look to spot it!
+  * [Pebble Sat](https://apps.repebble.com/pebble-sat_52d396683e2e256b6c00001e) ([source code](https://github.com/sarfata/pbsat)) automatically calculates and display the time of the next ISS pass over your current location. When the ISS is flying over, it also shows you where to look to spot it!
 
 ![](/images/blog/spaceapps-pebblesat.png)
 
@@ -49,7 +49,7 @@ Looking for inspiration? There are already some great Pebble apps for Space-fans
 If you need help, we would like to recommend a few channels to quickly get answers:
 
  - The #pebble IRC channel on irc.freenode.net - A lot of experienced Pebblers hang out on this channel and this is a great place to meet other Space Apps Challengers during the week-end.
- - Visit the [Pebble Developer Forums](https://forums.getpebble.com/categories/developer-discussion). They are also extremely active and already have answers to all the usual questions.
+ - Visit the [Pebble Developer Forums](https://forum.repebble.com/c/developers-ask-questions-and-get-help/7). They are also extremely active and already have answers to all the usual questions.
  - Contact us on [@pebbledev](https://twitter.com/pebbledev) - Most of our developer evangelism team is in Illinois this week-end for [HackIllinois](http://www.hackillinois.org) - Pinging us on twitter is a great way to get our attention.
 
 ## Tell us about your projects!

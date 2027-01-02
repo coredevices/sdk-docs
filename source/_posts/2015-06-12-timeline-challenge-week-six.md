@@ -44,7 +44,7 @@ Developing for the Pebble has been nothing less than an awesome experience! I
 got my red Pebble original as a Christmas present last year and as soon as I got
 it I wanted to start developing for the platform. Over the summer I started 
 working on my first app, 
-[uOttawa Card Manager](https://apps.getpebble.com/en_US/application/5468365c32e2d70d26000095),
+[uOttawa Card Manager](https://apps.repebble.com/uottawa-card-manager_5468365c32e2d70d26000095),
 which would allow me to view my meal plan balance at the uOttawa. Unfortunately, 
 at the time I did not know how to code in C so I went for their Pebble.js option 
 instead and in a few hours I had myself a working app. I was quite pleased with 
@@ -118,7 +118,7 @@ native language, C.
 **Are you working on any other projects that you'd like to talk about?**
 
 Other than improving my most recent app, 
-[Devboard](https://apps.getpebble.com/en_US/application/556bbaf730850a5fab000089),
+[Devboard](https://apps.repebble.com/devboard_556bbaf730850a5fab000089),
 I don't really have too many ideas for future apps. I'll be keeping an eye out 
 on the Reddit page to see if anyone has any requests and probably just focus on 
 improving the ones I've got out already. I'm also hoping to contribute more time
@@ -136,7 +136,7 @@ you can find me along with many other developers in the Slack group!
 ### Six Weeks to Go!
 
 Itching to become a Pebble developer? It's easy! Fire up 
-[CloudPebble](https://cloudpebble.net/), join our amazing 
+[CloudPebble](https://cloudpebble.repebble.com/), join our amazing 
 online community, and #makeawesomehappen. Keep submitting
 your work to the Pebble Timeline Challenge: we have 6 more weeks of awesome 
 prizes, swag, and opportunities! 

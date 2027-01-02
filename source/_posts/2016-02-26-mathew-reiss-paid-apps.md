@@ -8,8 +8,8 @@ image: /images/blog/authors/mathewreiss.png
 
 *This is a guest post by Mathew Reiss, developer of countless Pebble apps
 including
-[Snowy](https://apps.getpebble.com/en_US/application/561960c8a1dd2652af00000d)
-and [Yahoo! Fantasy Football](https://apps.getpebble.com/applications/55e74527646181ef07000047).*
+[Snowy](https://apps.repebble.com/snowy_561960c8a1dd2652af00000d)
+and Yahoo! Fantasy Football.*
 
 My goal with writing apps for Pebble has never been to make tons of money.
 Despite [Snowy's
@@ -95,7 +95,7 @@ for the best.
 
 The next step was to promote Snowy in channels where I expected solid
 conversion. This included the
-[Pebble Forums](https://forums.getpebble.com/discussion/30378/app-personal-assistant-meet-snowy-the-worlds-first-personal-assistant-for-pebble-time/p1),
+Pebble Forums,
 [Twitter](https://twitter.com/Idiot_Economist/status/679314463103836160), and
 [Reddit](https://www.reddit.com/r/pebble/comments/3xu8zj/meet_snowy_the_worlds_first_personal_assistant/)
 (r/pebble). The response on Reddit was the most significant, early adopters

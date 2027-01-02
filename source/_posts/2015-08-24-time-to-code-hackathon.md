@@ -45,7 +45,7 @@ our winners:
 
 Kurt (MetaDark) created his first ever app for the Pebble platform this weekend. 
 He designed a game called
-[circle attack](https://apps.getpebble.com/en_US/application/55a3377ec643f9989b00008d).
+[circle attack](https://apps.repebble.com/circle-attack_55a3377ec643f9989b00008d).
 His app makes use of plenty of API functionality such as: colors, animations, button events, 
 and randomization. I had a chance to speak with the developer and it sounds like he 
 really thought his app through by optimizing it in every way possible to 

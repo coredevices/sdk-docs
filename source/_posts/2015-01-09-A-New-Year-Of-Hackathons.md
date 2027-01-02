@@ -31,7 +31,7 @@ Here are some of the things we've seen in the Pebble community recently. If you
 see something you think should be included, let us know!
 
 * Matejdro has 
-  [found an interesting way](https://forums.getpebble.com/discussion/19365/android-tasker-app-manager-for-pebble-install-uninstall-pebble-apps-via-tasker) to 
+  [found an interesting way](https://web.archive.org/web/20150829041518/http://forums.getpebble.com:80/discussion/19365/android-tasker-app-manager-for-pebble-install-uninstall-pebble-apps-via-tasker) to 
   install Pebble apps from the locker using only a watchapp!
 
 * [Neutun Labs](http://neutun.com/) is using Pebble to help detect and measure 

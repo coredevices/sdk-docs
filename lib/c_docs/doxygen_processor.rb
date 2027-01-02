@@ -12,10 +12,14 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
+require 'yaml'
+
 module Pebble
   # Class of methods for processing Doxygen XML into 'sane' HTML.
   # rubocop:disable Metrics/ClassLength
   class DoxygenProcessor
+    REDIRECTS = YAML.load_file(File.join(__dir__, '../../source/_data/redirects.yaml')).to_h
+
     def initialize(platform)
       @platform = platform
     end
@@ -66,7 +70,7 @@ module Pebble
           child.content = '-'
         when 'ulink'
           child.name = 'a'
-          child['href'] = child['url'].sub(%r{^https?://developer.pebble.com/}, '/')
+          child['href'] = current_url(child['url'])
           child.remove_attribute('url')
         when 'text'
           # SKIP!
@@ -87,6 +91,15 @@ module Pebble
       node << Nokogiri::XML(highlight).at_css('pre')
       node.name = 'div'
       node['class'] = 'highlight'
+    end
+
+    # The SDK headers link to the old developer sites, often at paths that have moved since.
+    def current_url(url)
+      old_site = %r{\A(?:https?:)?//developer\.(?:get)?pebble\.com(?=/)}
+      return url unless url.match?(old_site)
+      path, hash = url.sub(old_site, '').split('#', 2)
+      5.times { path = REDIRECTS[path] || REDIRECTS["#{path.chomp('/')}/index.html"] || path }
+      hash && !path.include?('#') ? "#{path}##{hash}" : path
     end
 
     def process_node_ref(child, mapping)

@@ -9,7 +9,7 @@ image: /images/blog/water-glass.png
 
 Doctors have been telling us this for years: drink 8 glasses of water a day,
 preferably more. Now, with the 10th winner of the Pebble Timeline Challenge, 
-[8-A-Day](https://apps.getpebble.com/en_US/application/5544c004946ce2b650000037),
+[8-A-Day](https://apps.repebble.com/8-a-day_5544c004946ce2b650000037),
 you can have your Pebble remind you instead! Get pinged hourly, and use your 
 timeline to stay healthy and hydrated. 
 
@@ -50,7 +50,7 @@ good fun, and the SDK and CloudPebble made things easy.
 
 After I completed 8-A-Day, I had an idea for a multi-player game built within 
 the timeline,
-[Timeline Tag](https://apps.getpebble.com/en_US/application/5551e85defff0cc943000026). 
+[Timeline Tag](https://apps.repebble.com/timeline-tag_5551e85defff0cc943000026). 
 As I'd already built my infrastructure for 8-A-Day, it took very little effort 
 to build the game and get it live - which I was pretty happy about, and it shows 
 how easy it is to get an app going.
@@ -128,7 +128,7 @@ I just wanted to finish up by saying that I love the concept of the timeline.
 It's the perfect companion to the watch form factor, and I'm always interested 
 to hear about apps that are using it - especially some of the more creative and 
 out-of-the-box ideas like the 
-[Pokedex Challenge](https://apps.getpebble.com/en_US/application/5570838dddc5cc8060000012). 
+[Pokedex Challenge](https://apps.repebble.com/pokedex-challenge_5570838dddc5cc8060000012). 
 It's really easy to build timeline apps, so if you have any creative, or crazy 
 ideas, go for it! :-)
 
@@ -138,7 +138,7 @@ ideas, go for it! :-)
 
 The Pebble Timeline Challenge is almost over! With only two weeks left, you 
 don't want to delay your participation any more. 
-[Publish](https://dev-portal.getpebble.com/) your apps, 
+[Publish](https://web.archive.org/web/20161207162737/https://dev-portal.getpebble.com/) your apps, 
 [submit](https://docs.google.com/forms/d/1chfXdxYy1vsu9s_qLzpvqveJ6UiVuiALLScCumIWHL0/viewform?c=0&w=1)
 your entries, and **#makeawesomehappen**.  
 

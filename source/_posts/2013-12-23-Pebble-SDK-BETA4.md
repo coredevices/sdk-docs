@@ -16,7 +16,7 @@ This version gets us even closer to an official 2.0 release with more fixes and 
  * Improved errors handling for PebbleKit JS apps on iOS and Android
  * [Read the full Changelog / Release Notes](/sdk/changelogs/2.0-BETA4)
 
-Pebble 1.x apps are not compatible with Pebble SDK 2.0 - but **if you upload a 2.0 build of your application, we will automatically upgrade your users to the new version**. To take advantage of this, you just need to submit your application in the [Pebble appstore](https://dev-portal.getpebble.com/) and add the Name and UUID of your 1.x apps.
+Pebble 1.x apps are not compatible with Pebble SDK 2.0 - but **if you upload a 2.0 build of your application, we will automatically upgrade your users to the new version**. To take advantage of this, you just need to submit your application in the [Pebble appstore](https://web.archive.org/web/20161207162737/https://dev-portal.getpebble.com/) and add the Name and UUID of your 1.x apps.
 
 We've also got a special treat for our designer friends! Today we're adding a new document to the Pebble library, the [Pebble UX Design Guide](/guides/design-and-interaction/). This guide is written for designers and soon-to-be-designers of Pebble apps who want to create a cohesive user experience that works with the latest Pebble SDK functionality.
 
@@ -41,4 +41,4 @@ We've started hosting our [open (in-person) labs](/blog/2013/11/03/Developer-New
 If you're going to [CES](https://www.cesweb.org/) in January 2014, please do get in touch! We'd love to say hi and get you some Pebble goodies. We'll also be working hard the weekend before CES at the [AT&T Developer Summit Hackathon](https://devsummit.att.com/); stop by for a chance to hack on the Pebble and to win some amazing wearables prizes!
 
 ####Come work with us at Pebble!
-We're hiring like crazy right now and we'd love to have you come join us! Pebble is a fantastic place to work and there are countless opportunities for you to grow within the organization. Check out our [jobs page](https://www.getpebble.com/pages/jobs) for more details.
+We're hiring like crazy right now and we'd love to have you come join us! Pebble is a fantastic place to work and there are countless opportunities for you to grow within the organization. Check out our [jobs page](https://web.archive.org/web/20130924131912/http://getpebble.com/pages/jobs) for more details.

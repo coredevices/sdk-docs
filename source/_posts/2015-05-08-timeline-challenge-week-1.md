@@ -133,4 +133,4 @@ programming for Pebble.
 
 We're so excited for you to #makeawesomehappen!
 
-[appstore-link]: https://apps.getpebble.com/applications/55197642d6fa6f2633000092
+[appstore-link]: https://apps.repebble.com/battery_55197642d6fa6f2633000092

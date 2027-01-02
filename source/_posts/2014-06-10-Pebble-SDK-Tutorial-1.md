@@ -324,7 +324,7 @@ come in future instalments!
 The full source code file we have built up over the course of this article can
 be found [here](https://gist.github.com/C-D-Lewis/a911f0b053260f209390) and
 directly imported into CloudPebble
-[as a new project](https://cloudpebble.net/ide/gist/a911f0b053260f209390). If
+[as a new project](https://cloudpebble.repebble.com/ide/gist/a911f0b053260f209390). If
 your code doesn't compile, have a look at this and see where you may have gone
 wrong.
 

@@ -16,4 +16,14 @@ describe Pebble::DoxygenProcessor do
     expect(href('http://developer.pebble.com/guides/pebble-timeline/')).to eq('/guides/pebble-timeline/')
     expect(href('https://example.com/tools/color-picker/')).to eq('https://example.com/tools/color-picker/')
   end
+
+  it 'updates links written as HTML in the SDK headers' do
+    link = '&lt;a href="http://developer.getpebble.com/guides/pebble-timeline/"&gt;x&lt;/a&gt;'
+    ["#{link}\n", "#{link} and #{link}\n"].each do |html|
+      node = Nokogiri::XML("<desc><para><htmlonly>#{html}</htmlonly></para></desc>").root
+      out = Pebble::DoxygenProcessor.new('basalt').process_description(node, [])
+      expect(out).to include('href="/guides/pebble-timeline/"')
+      expect(out).not_to include('getpebble')
+    end
+  end
 end

@@ -115,6 +115,7 @@ module Pebble
     def process_node_htmlonly(node)
       decoder = HTMLEntities.new
       xml = Nokogiri::XML('<root>' + decoder.decode(node.content) + '</root>')
+      xml.css('a[href]').each { |link| link['href'] = current_url(link['href']) }
       node_count = xml.root.children.size
       process_node_htmlonly_simple(node, xml) if node_count == 2
       process_node_htmlonly_complex(node, xml) if node_count > 2

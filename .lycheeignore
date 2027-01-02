@@ -27,4 +27,4 @@
 # the page now redirects to /sdk/ and has no such anchor.
 /sdk/download/?#testing-beta-sdks
 # Colors in the picker's URL are read by its script, not anchors
-/guides/tools-and-resources/color-picker/(?:index\.html)?#(?:00|55|AA|FF){3}$
+/guides/tools-and-resources/color-picker(?:/(?:index\.html)?)?#(?:00|55|AA|FF){3}$

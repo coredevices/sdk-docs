@@ -58,16 +58,17 @@ the instructions themselves come from the pebbleos repository.
    installs apps into the running emulator. To try the firmware without
    building anything, open the [Playground](/pebbleos/docs/playground/).
 2. Configure and build again for the board of your watch, from the table
-   under [Boards](#boards), bundle a `.pbz` with
-   [`pbl bundle`](/pebbleos/docs/pbl/bundle/), and install it in one of three
-   ways: sideload the file
+   under [Boards](#boards). To sideload the firmware, create a `.pbz` with
+   [`pbl bundle`](/pebbleos/docs/pbl/bundle/). Sideload the file
    [with the Pebble app](/pebbleos/docs/pbl/bundle/#sideloading-with-the-pebble-app)
-   (*Firmware Update Debug* > *Sideload FW*, with debug options shown); send
+   (*Firmware Update Debug* > *Sideload FW*, with debug options shown) or send
    it through the
    {% guide_link tools-and-resources/developer-connection %} as described in
-   [Sideloading with the pebble tool](/pebbleos/docs/pbl/bundle/#sideloading-with-the-pebble-tool);
-   or, on a board with its debug connector exposed, flash it with
-   [`pbl flash`](/pebbleos/docs/pbl/flash/).
+   [Sideloading with the pebble tool](/pebbleos/docs/pbl/bundle/#sideloading-with-the-pebble-tool).
+   Alternatively, on a board with its debug connector exposed, connect a
+   programmer and use [`pbl run`](/pebbleos/docs/pbl/run/) to flash the
+   build directly. By default, this flashes every image in the build,
+   including the bootloader if present.
 
 Read [Installing a Custom Build](#installing-a-custom-build) before step 2.
 

@@ -61,7 +61,7 @@ dramatically and lets us keep our phones in our pockets at the right time.
 How awesome would it be if Pebblers all over the world were able to have
 that same luxury? Can we incorporate the Pebble timeline into that experience?
 
-[Join the Discussion >{more}](https://forums.getpebble.com/discussion/28486/transportation-apps#latest)
+[Join the Discussion >{more}](https://web.archive.org/web/20150916174745/http://forums.getpebble.com:80/discussion/28486/transportation-apps)
 
 ## Workout Companions
 
@@ -73,7 +73,7 @@ what you did. There are some great timers, stopwatches, running & biking
 trackers, and rep counters out there, but we haven’t yet seen the whole
 package come together.
 
-[Join the Discussion >{more}](https://forums.getpebble.com/discussion/28487/workout-companions#latest)
+[Join the Discussion >{more}](https://web.archive.org/web/20150909150938/http://forums.getpebble.com:80/discussion/28487/workout-companions)
 
 ## Gift Cards, Loyalty, Ticketing
 
@@ -91,8 +91,6 @@ made a lot of sense - get events on your Pebble timeline and launch your tickets
 right from your wrist. How can we get everyone’s tickets and cards onto
 their wrists?
 
-[Join the Discussion >{more}](https://forums.getpebble.com/discussion/28498/gift-cards-loyalty-cards-and-ticketing#latest)
-
 ## Local Discovery
 
 > What's happening in your city tonight?
@@ -103,7 +101,7 @@ landing right on your timeline. We love using services like Eventbrite,
 Meetup, Songkick, and Bandsintown to discover what’s going on near us —
 how can we bring this to Pebble?
 
-[Join the Discussion >{more}](https://forums.getpebble.com/discussion/28488/local-discovery#latest)
+[Join the Discussion >{more}](https://web.archive.org/web/20150916174750/http://forums.getpebble.com:80/discussion/28488/local-discovery)
 
 ## Pebble to Pebble Communication
 
@@ -115,8 +113,6 @@ Pebblers without even needing a phone?
 [Boopy](https://apps.repebble.com/application/556211d49853b8c3f30000b9)
 is an awesome start - how far can we take this?
 
-[Join the Discussion >{more}](https://forums.getpebble.com/discussion/28489/watch-to-watch-communication#latest)
-
 ## Tasks, Reminders, Todo Lists
 
 > Pebblers are busy people who get stuff done
@@ -125,7 +121,7 @@ With timeline as a core experience on the Pebble Time and the Voice API
 coming soon, we’re excited to see how developers can make Pebble the
 ultimate tool for productivity.
 
-[Join the Discussion >{more}](https://forums.getpebble.com/discussion/28490/tasks-reminders-to-dos#latest)
+[Join the Discussion >{more}](https://web.archive.org/web/20150916174800/http://forums.getpebble.com:80/discussion/28490/tasks-reminders-to-dos)
 
 ## Addictive Games
 
@@ -140,7 +136,7 @@ And don’t forget, you’ve got a few tricks up your sleeve to keep them
 coming back… (e.g. [timeline pins](/guides/pebble-timeline/), the
 [Wakeup API](/guides/events-and-services/wakeups/)).
 
-[Join the Discussion >{more}](https://forums.getpebble.com/discussion/28491/addictive-games#latest)
+[Join the Discussion >{more}](https://web.archive.org/web/20160331010028/https://forums.getpebble.com/discussion/28491/addictive-games)
 
 ## Home
 
@@ -152,7 +148,7 @@ more connected, Pebble can become the primary controller and monitor for everyth
 [Leaf](https://apps.repebble.com/applications/52ccd42551a80d792600002c)
 is an awesome example -- let’s keep it going.
 
-[Join the Discussion >{more}](https://forums.getpebble.com/discussion/28492/pebble-for-the-home#latest)
+[Join the Discussion >{more}](https://web.archive.org/web/20150903000630/http://forums.getpebble.com:80/discussion/28492/pebble-for-the-home)
 
 ## Security
 
@@ -163,7 +159,7 @@ has shown us the power of Pebble for easy two factor authentication. Whether
 it’s for physical or digital spaces, a watch that’s always on you is the perfect
 tool to keep what matters safe. Let’s see what else Pebble can unlock...
 
-[Join the Discussion >{more}](https://forums.getpebble.com/discussion/28493/pebble-for-security#latest)
+[Join the Discussion >{more}](https://web.archive.org/web/20150916174818/http://forums.getpebble.com:80/discussion/28493/pebble-for-security)
 
 ## Enterprise
 
@@ -174,7 +170,7 @@ services, retailers, and brands. At the same time, employees and managers
 have a newfound ability to notify, organize, coordinate, and learn from
 one another. The grass is green and the sky’s the limit.
 
-[Join the Discussion >{more}](https://forums.getpebble.com/discussion/28494/pebble-for-businesses#latest)
+[Join the Discussion >{more}](https://web.archive.org/web/20150903000635/http://forums.getpebble.com:80/discussion/28494/pebble-for-businesses)
 
 ## On Demand
 
@@ -185,8 +181,6 @@ and on-demand. Pebble is always with you, always on, and always a button
 click away from something awesome.
 
 Let’s give Pebble a few more superpowers…
-
-[Join the Discussion >{more}](https://forums.getpebble.com/discussion/28495/pebble-for-on-demand#latest)
 
 ## Stay in the Know
 
@@ -202,7 +196,7 @@ wherever they are.
 Maybe you even want to find ways to time-travel into
 the future? We’re listening.
 
-[Join the Discussion >{more}](https://forums.getpebble.com/discussion/28496/pebble-and-staying-in-the-know#latest)
+[Join the Discussion >{more}](https://web.archive.org/web/20150916174823/http://forums.getpebble.com:80/discussion/28496/pebble-and-staying-in-the-know)
 
 ## Time
 
@@ -213,7 +207,7 @@ sorts of awesome watchfaces -- dynamic, digital, analog, weather... but
 there’s always more that can be done. If you can think up and create new,
 innovative ways to tell time, we’re interested.
 
-[Join the Discussion >{more}](https://forums.getpebble.com/discussion/28497/time#latest)
+[Join the Discussion >{more}](https://web.archive.org/web/20160331084327/https://forums.getpebble.com/discussion/28497/time)
 
 ---
 

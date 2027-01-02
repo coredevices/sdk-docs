@@ -21,6 +21,6 @@ Known issue:
 
 * Pairing a Pebble during onboarding may not succeed.  If you run into problems, exit the Pebble app.  Remove the pairing entry from Android BT settings & your Pebble.  Then pair manually using BT settings.
 
-Please report problems and bugs in [the forums](https://forums.getpebble.com/discussion/11651/pebble-2-0-android-beta11-feedback).
+Please report problems and bugs in [the forums](https://web.archive.org/web/20150602003002/http://forums.getpebble.com/discussion/11651/pebble-2-0-android-beta11-feedback).
 
 Have a great day!

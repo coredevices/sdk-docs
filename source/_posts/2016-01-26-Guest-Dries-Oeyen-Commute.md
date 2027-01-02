@@ -6,7 +6,7 @@ tags:
 image: /images/blog/guestblogdries_icon.jpeg
 ---
 
-*This is a guest post by Dries Oeyen, developer of the Pebble app [Commute](https://apps.getpebble.com/applications/564f706e86b141be60000081) and Rockstar of Belgium's Pebble Developer Meetup, [PebbleBelgium](http://www.meetup.com/PebbleBelgium/).*
+*This is a guest post by Dries Oeyen, developer of the Pebble app [Commute](https://apps.repebble.com/commute_564f706e86b141be60000081) and Rockstar of Belgium's Pebble Developer Meetup, [PebbleBelgium](http://www.meetup.com/PebbleBelgium/).*
 
 Hello everyone. I'm [Dries Oeyen](http://nexworx.com) and I live in Belgium, a tiny country in Europe. In case you're wondering what Belgium is like: in the morning on weekdays, it looks roughly like this:
 
@@ -17,7 +17,7 @@ Hello everyone. I'm [Dries Oeyen](http://nexworx.com) and I live in Belgium, a t
 Joking aside, traffic really is terrible here. Depending on a multitude of factors, my trip to work can take anywhere between 35 minutes and an hour. Firing up the Google Maps app every morning to check traffic conditions quickly became routine, but Maps is a big and kinda clunky app for this use-case. I only wanted to know when to hop in the car in order to arrive at work on time, and whether to take the highway or the backroad. More importantly: I wanted this information in a glanceable format, right at my fingertips. One day, as I was stuck in traffic once again, I looked at the Pebble on my wrist to check the time. And then it struck me.
 
 ## Build it...
-That night when I came home, I opened my code editor and I got to work. At that point, I had some limited experience with the Pebble SDK: I had written a basic Pebble.js app in 2014, which I then ported to the C SDK after taking a conveniently timed C class at school. However, this time I wanted to spice things up with a completely custom interface. Thankfully, Pebble's documentation is truly fantastic and somehow makes writing C a breeze (really!). I quickly got the hang of how to use Pebble's UI APIs, and before too long I shipped the first version of my new app. [Commute](https://apps.getpebble.com/applications/564f706e86b141be60000081) was born.
+That night when I came home, I opened my code editor and I got to work. At that point, I had some limited experience with the Pebble SDK: I had written a basic Pebble.js app in 2014, which I then ported to the C SDK after taking a conveniently timed C class at school. However, this time I wanted to spice things up with a completely custom interface. Thankfully, Pebble's documentation is truly fantastic and somehow makes writing C a breeze (really!). I quickly got the hang of how to use Pebble's UI APIs, and before too long I shipped the first version of my new app. [Commute](https://apps.repebble.com/commute_564f706e86b141be60000081) was born.
 
 <blockquote class="twitter-tweet" lang="nl"><p lang="en" dir="ltr">Strong start for Commute! Well over 100 users in just 12 hours. Happy with the adoption! :) <a href="https://t.co/dYOvptAYDa">https://t.co/dYOvptAYDa</a> <a href="https://t.co/jMkbLiz09r">pic.twitter.com/jMkbLiz09r</a></p>&mdash; Dries Oeyen (@DriesOeyen) <a href="https://twitter.com/DriesOeyen/status/669118468587933700">24 november 2015</a></blockquote>
 <script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>

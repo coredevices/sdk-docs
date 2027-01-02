@@ -7,7 +7,7 @@ tags:
 
 Hi Pebblers!
 
-It's no secret that we've been hard at work developing better software for Pebble and this Wednesday, November 6th, we'll be making a very important announcement. You're invited to join our livestream event at 10AM PST to hear what awesome new things we've been working on to make Pebble a more robust and feature-rich platform. To tune in, visit [https://www.getpebble.com](https://www.getpebble.com) on Wednesday morning after 9AM PST to obtain a link for the livestream. After the live broadcast hosted by Eric and our very own [Thomas](https://www.twitter.com/sarfata), we will be leading a Reddit AMA discussion at noon (12PM PST) to answer any lingering questions you may have.
+It's no secret that we've been hard at work developing better software for Pebble and this Wednesday, November 6th, we'll be making a very important announcement. You're invited to join our livestream event at 10AM PST to hear what awesome new things we've been working on to make Pebble a more robust and feature-rich platform. To tune in, visit [https://www.getpebble.com](https://repebble.com/) on Wednesday morning after 9AM PST to obtain a link for the livestream. After the live broadcast hosted by Eric and our very own [Thomas](https://www.twitter.com/sarfata), we will be leading a Reddit AMA discussion at noon (12PM PST) to answer any lingering questions you may have.
 
 
 

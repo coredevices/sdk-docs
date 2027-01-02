@@ -10,7 +10,7 @@ image: /images/blog/ifttt.png
 The core goal of [IFTTT](https://ifttt.com/) (If This, Then That) is to use the 
 Internet to simplify your life, and there is no better device to help with that 
 goal than your Pebble! 
-[Pushbutton](https://apps.getpebble.com/en_US/application/556111e92ff3b5887c000122), 
+[Pushbutton](https://web.archive.org/web/20161207155506/https://apps.getpebble.com/en_US/application/556111e92ff3b5887c000122), 
 the 4th winner of the Pebble Timeline Challenge, works with any IFTTT Do Button 
 action to help you create shortcuts for your daily life.
 

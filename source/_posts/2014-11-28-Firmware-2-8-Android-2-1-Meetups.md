@@ -76,15 +76,15 @@ Here are some of the things we've seen in the Pebble community recently. If you
 see something you think should be included, let us know!
 
 * The 
-  ["Velocity" watchface by Ycleptic Studios](https://apps.getpebble.com/applications/546b75b8bef790baf90000bb) 
+  ["Velocity" watchface by Ycleptic Studios](https://apps.repebble.com/velocity_546b75b8bef790baf90000bb) 
   has a sleek look as well as a cool accelerometer-based watchface configuration
   solution.
 
 * SwimIO updated their 
-  ["The Kevin Pacey" swimming app](https://apps.getpebble.com/applications/536d0c4dbcec8f825000026e) 
+  ["The Kevin Pacey" swimming app](https://apps.repebble.com/the-kevin-pacey-swimming-pace-app_536d0c4dbcec8f825000026e) 
   to better help you keep track of your swimming progress.
 
-* [JavaPay](https://apps.getpebble.com/applications/54527bf9d692a12cfa000081) 
+* [JavaPay](https://apps.repebble.com/javapay_54527bf9d692a12cfa000081) 
   (formerly PebbleBucks) by Alexsander Akers allows you to use your Starbucks
   card from your wrist!
 

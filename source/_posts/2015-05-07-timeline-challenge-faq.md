@@ -9,7 +9,7 @@ banner: /images/blog/timelinechallengefaq.png
 We hope everyone is as excited about the
 [Timeline Challenge](/blog/2015/04/14/the-timeline-challenge-is-live/)
  as we are! Look out for details on our first winner,
-[Battery+](https://apps.getpebble.com/applications/55197642d6fa6f2633000092),
+[Battery+](https://apps.repebble.com/battery_55197642d6fa6f2633000092),
 in this week’s [developer newsletter](http://pbl.io/devnewsletter).
 
 Below, we’ve answered some of the questions that have been popping up
@@ -57,7 +57,7 @@ Of course! We would love to see the improvements you’ve made.
 
 If you’ve just heard about the Timeline Challenge, don’t worry! There’s plenty
 of time to get involved. Make sure you check out our [guides](/guides/) and
-[documentation](/docs) online, boot up [CloudPebble](https://cloudpebble.net/),
+[documentation](/docs) online, boot up [CloudPebble](https://cloudpebble.repebble.com/),
 and get started!
 
 We can’t wait to see what the next 11 weeks hold!

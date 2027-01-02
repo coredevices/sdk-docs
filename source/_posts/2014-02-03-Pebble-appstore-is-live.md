@@ -23,7 +23,7 @@ Here are some answers to the most pressing questions:
 
  * Can I see how many people have downloaded my application?
 
-   Not yet, but we are collecting analytics and we'll make them available in the [developer dashboard](http://dev-portal.getpebble.com) very soon.
+   Not yet, but we are collecting analytics and we'll make them available in the [developer dashboard](https://web.archive.org/web/20161207162737/https://dev-portal.getpebble.com/) very soon.
 
  * When is the next update of JavaScript apps coming?
 
@@ -48,7 +48,7 @@ Here are some answers to the most pressing questions:
    **Please do not use this version of PebbleKit to submit an application to Apple.** There is a known bug that can cause your application to crash when it's in the background. It will be fixed in an upcoming SDK release.
 
 
-Join us on the [developer forums](https://forums.getpebble.com/categories/developer-discussion) to discuss any problems or share questions. If your question must remain private, you can [contact us](/contact). We are also listening on [@pebbledev](https://twitter.com/pebbledev).
+Join us on the [developer forums](https://forum.repebble.com/c/developers-ask-questions-and-get-help/7) to discuss any problems or share questions. If your question must remain private, you can [contact us](/contact). We are also listening on [@pebbledev](https://twitter.com/pebbledev).
 
 Cheers!
 Cherie & Thomas - On behalf of Team Pebble

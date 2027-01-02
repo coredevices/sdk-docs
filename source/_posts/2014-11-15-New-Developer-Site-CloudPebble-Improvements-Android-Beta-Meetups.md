@@ -80,7 +80,7 @@ see something you think should be included, let us know!
 
 [ZSH Completion for the pebble tool (by @iNeal)](https://github.com/Neal/pebble-zsh-completion)
 
-[Writing Pebble apps in C++ (by Pebble Forums user Wayne06)](https://forums.getpebble.com/discussion/17349/writing-pebble-apps-in-c-mild-success-one-stumbling-block-resolved)
+[Writing Pebble apps in C++ (by Pebble Forums user Wayne06)](https://web.archive.org/web/20141027055600/http://forums.getpebble.com:80/discussion/17349/writing-pebble-apps-in-c-mild-success-one-stumbling-block-resolved)
 
 ## Meetups
 

@@ -36,7 +36,7 @@ We are also sharing with you the documentation for the timeline. As explained in
 
 There are a lot of other new features in 3.0 such as:
 
-+ Support for 64 colors which all [have a name](/tools/color-picker/)!
++ Support for 64 colors which all [have a name](/guides/tools-and-resources/color-picker/)!
 + A brand new [animation framework](``Animation``)
 + PNG and Animated PNG support in the SDK
 + Detecting which platforms you are building for at compile time

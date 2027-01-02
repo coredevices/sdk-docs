@@ -17,7 +17,7 @@ This is what changed in this version:
  * Added logs to better understand the battery drain problems.
  * (Updated) `getAccountToken()` now works on Android
 
-Please install this version and report problems and bugs in [the forums](https://forums.getpebble.com/discussion/10876/pebble-2-0-android-beta-feedback#latest).
+Please install this version and report problems and bugs in [the forums](https://web.archive.org/web/20150606002516/http://forums.getpebble.com/discussion/10876/pebble-2-0-android-beta-feedback).
 
 Here is a list of known issues in this version:
 

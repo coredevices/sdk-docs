@@ -42,7 +42,7 @@ guidelines. Stay tuned for updates on these guides via our
 ## How to Enter the Challenge
 
 To be considered for the challenge, make sure you have 
-[published your app](https://dev-portal.getpebble.com/) to the Pebble appstore
+[published your app](https://web.archive.org/web/20161207162737/https://dev-portal.getpebble.com/) to the Pebble appstore
 and then fill out our [Google Form](http://goo.gl/forms/1pOhTRoxJq). Share your app 
 with the world using \#timelinechallenge to get beta testers and new Pebble Time users 
 to download your app!

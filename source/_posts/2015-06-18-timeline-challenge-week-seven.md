@@ -8,7 +8,7 @@ banner: /images/blog/greeneys_collage.png
 
 As the summer begins, we're all feeling the urge to relax a bit. With the 7th 
 winner of the Pebble Timeline Challenge, 
-[Greeney's Run](https://apps.getpebble.com/en_US/application/554f9adb4e604b9ed3000071), 
+[Greeney's Run](https://apps.repebble.com/greeney-s-run_554f9adb4e604b9ed3000071), 
 you can take a break by playing this colorful, exciting game! Rack up points
 while traveling through meadows, beaches, and more.
 

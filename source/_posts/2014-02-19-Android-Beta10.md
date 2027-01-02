@@ -29,4 +29,4 @@ Known problems:
  * The onboarding process will restart if you enable Accessibility. Workaround: Do not enable accessibility in the onboarding process.
  * If you are upgrading from a pre-2.0 firmware, you will need to first upgrade your watch to 1.14. Upgrading from earlier version is not fully supported at the moment. (To upgrade your Pebble firmware, please use the Pebble 1.9.6 app available in Google Play).
 
-Please install this version and report problems and bugs in [the forums](https://forums.getpebble.com/discussion/10876/pebble-2-0-android-beta-feedback#latest).
+Please install this version and report problems and bugs in [the forums](https://web.archive.org/web/20150606002516/http://forums.getpebble.com/discussion/10876/pebble-2-0-android-beta-feedback).

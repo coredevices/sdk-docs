@@ -4,7 +4,7 @@ tags:
 header: /images/blog/pebble-app-challenge.png
 ---
 
-**UPDATE:** The next round of Pebble App Challenge voting—narrowing down our 16 finalists—has been postponed for now. We will update the voting schedule after [a recent issue with the iOS Pebble app](https://forums.getpebble.com/discussion/12296/issue-pebble-ios-app-v2-1-updated-31-mar-crashing/p1) has been resolved.
+**UPDATE:** The next round of Pebble App Challenge voting—narrowing down our 16 finalists—has been postponed for now. We will update the voting schedule after [a recent issue with the iOS Pebble app](https://web.archive.org/web/20150910151754/http://forums.getpebble.com/discussion/12296/issue-pebble-ios-app-v2-1-updated-31-mar-crashing/p1) has been resolved.
 
 The public has spoken! The Top16 finalists for the Pebble App Challenge have been selected!
 

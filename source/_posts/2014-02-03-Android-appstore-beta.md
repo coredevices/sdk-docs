@@ -17,11 +17,11 @@ You can help us finalize the Android app and ship it to everyone very quickly:
  * Report bugs
 
    Please install it on your device, use it to download apps from the Pebble appstore and share any bug you might encounter.
-   **Update**: We have opened a dedicated forum thread to discuss the Android Beta. [Join the discussion!](https://forums.getpebble.com/discussion/10876/pebble-2-0-android-beta)
+   **Update**: We have opened a dedicated forum thread to discuss the Android Beta. [Join the discussion!](https://web.archive.org/web/20150601191954/http://forums.getpebble.com/discussion/10876/pebble-2-0-android-beta)
 
  * Refer your Android developer friends to Pebble!
 
-   Do you know any great Android developers? Tell them about Pebble, tell them how much you would appreciate them joining us to make a real difference in your life! Seriously, we are hiring: [please apply!](http://pages.getpebble.com/pages/jobs).
+   Do you know any great Android developers? Tell them about Pebble, tell them how much you would appreciate them joining us to make a real difference in your life! Seriously, we are hiring: [please apply!](https://web.archive.org/web/20150307014504/http://pages.getpebble.com:80/pages/jobs).
 
 This is a BETA release, and comes with some known issues that we are working on:
 

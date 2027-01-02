@@ -14,7 +14,7 @@ Pebble is very excited to support this hackathon with some Pebbles and technical
 
 # First steps
 
-First things first, if you have not done so, please claim your Pebble with the organizers. Every team gets one Pebble. To set up your Pebble, you will need the iOS or Android Pebble application. You can follow installation instructions on [go.getpebble.com](http://go.getpebble.com).
+First things first, if you have not done so, please claim your Pebble with the organizers. Every team gets one Pebble. To set up your Pebble, you will need the iOS or Android Pebble application. You can follow installation instructions on [go.getpebble.com](https://web.archive.org/web/20130919073531/http://go.getpebble.com/).
 
 There are different ways to do Pebble development:
 

@@ -7,7 +7,7 @@ language: c
 ---
 **UPDATE** - *June 17, 2015*
 
-Now supports the full range of RGB colors (255x255x255)! Check out [this forum post](https://forums.getpebble.com/discussion/comment/144191/#Comment_144191) for more info.
+Now supports the full range of RGB colors (255x255x255)! Check out this forum post for more info.
 ---
 
 This library provides easy functions for creating dithered rectangles and circles,

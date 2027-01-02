@@ -6,7 +6,7 @@ tags:
 ---
 
 You might have noticed a bit of a buzz around Pebble today - we have officially
-launched our **[third Kickstarter campaign](https://pebble.com/kickstarter)**,
+launched our **[third Kickstarter campaign]({{ site.links.kickstarter3 }})**,
 and it is jam packed with exciting new products and features for developers to
 explore and hack on. We have been hard at work not only creating the next
 generation of health-focused smartwatches, but also refining what great wearable
@@ -173,4 +173,4 @@ We’re counting on your support to make all of this happen - so go treat yourse
 to some awesome new Pebble products, and help us show the world what wearables
 should look like!
 
-https://pebble.com/kickstarter
+{{ site.links.kickstarter3 }}

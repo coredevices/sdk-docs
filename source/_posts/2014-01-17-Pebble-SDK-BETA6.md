@@ -84,6 +84,6 @@ We strongly recommend you switch to this new model instead of directly installin
 
 * We will have a [Pebble Virtual Lab](http://pebbledev-virtuallab-0120.eventbrite.com) session next friday from 9 am to 12 PST, that is 16 to 20 UTC. Hopefully this timeframe will be more practical for those of you in Europe.
 
-* The [developer forums](https://forums.getpebble.com/categories/developer-discussion) are the best place to get assistance. You can also [contact us](/contact).
+* The [developer forums](https://forum.repebble.com/c/developers-ask-questions-and-get-help/7) are the best place to get assistance. You can also [contact us](/contact).
 
-* We’re still hiring like crazy right now and we’d love to have you come join us! Pebble is a fantastic place to work and there are countless opportunities for you to grow within the organization. Check out our [jobs page](https://www.getpebble.com/pages/jobs) for more details.
+* We’re still hiring like crazy right now and we’d love to have you come join us! Pebble is a fantastic place to work and there are countless opportunities for you to grow within the organization. Check out our [jobs page](https://web.archive.org/web/20130924131912/http://getpebble.com/pages/jobs) for more details.

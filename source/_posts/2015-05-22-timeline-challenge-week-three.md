@@ -9,7 +9,7 @@ banner: /images/blog/leafbanner.png
 With the rise of the Internet of Things (IoT), the number IoT products has 
 increased almost exponentially. Slowly, connections between these devices are 
 also being forged. 
-[Leaf](https://apps.getpebble.com/en_US/application/52ccd42551a80d792600002c), 
+[Leaf](https://web.archive.org/web/20161207160422/https://apps.getpebble.com/en_US/application/52ccd42551a80d792600002c), 
 the 3rd winner of the Pebble Timeline Challenge, falls into this latter 
 category: the application allows your Pebble to act as a remote control for your 
 [Nest](https://nest.com/thermostat/life-with-nest-thermostat/) thermostat from 

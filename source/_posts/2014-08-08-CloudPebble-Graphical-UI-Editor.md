@@ -89,7 +89,7 @@ extra elements in the `show_your_window` function.
 And remember: this is just the first iteration! We plan to regularly enhance the
 UI editor to expand its capabilities. We would appreciate your feedback! If you
 have any comments, send them to cloudpebble@getpebble.com or post them
-[on our forum](https://forums.getpebble.com/categories/developer-discussion).
+[on our forum](https://forum.repebble.com/c/developers-ask-questions-and-get-help/7).
 
 If you want to go further still, come visit us! We recently [announced our
 second annual Developer Retreat](/events/developer-retreat-2014/) and

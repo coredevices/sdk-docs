@@ -89,7 +89,7 @@ see something you think should be included, let us know!
   weather information.
 
 * Pebble Developer Edwin Finch has
-  [created a playlist of videos](https://forums.getpebble.com/discussion/19027/pebble-development-tutorial-series-on-youtube-by-edwin-finch#latest)
+  [created a playlist of videos](https://web.archive.org/web/20150421235608/http://forums.getpebble.com:80/discussion/19027/pebble-development-tutorial-series-on-youtube-by-edwin-finch)
   aimed at helping new developers get into making apps for the Pebble platform.
   If you prefer your instruction in video format, be sure to have a look!
 

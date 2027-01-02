@@ -4,7 +4,7 @@ tags:
 - '#makeawesomehappen'
 ---
 
-It seems the summer days are only increasing the energy of Pebble developers! There were lots of new watchfaces [announced on the forums](https://forums.getpebble.com/categories/watchapp-directory) this week. It's getting hard to try all of them!
+It seems the summer days are only increasing the energy of Pebble developers! There were lots of new watchfaces [announced on the forums](https://web.archive.org/web/20160324211652/https://forums.getpebble.com/categories/watchapp-directory) this week. It's getting hard to try all of them!
 
 Watchfaces are a very visible part of the work they are doing but they are also inventing new ways to use the Pebble SDK. Featured this week: how to take screenshots of your apps, getting facebook and twitter on your wrist (for iOS and Android), wearing barcodes and paying your respect to an old Chinese custom!
 
@@ -24,7 +24,7 @@ Here is a little demo:
 
 Pretty awesome!
 
-[screenshots]: https://forums.getpebble.com/discussion/4557/how-can-i-take-a-screenshot-of-a-pebble-watch-face
+[screenshots]: https://web.archive.org/web/20150413045531/http://forums.getpebble.com:80/discussion/4557/how-can-i-take-a-screenshot-of-a-pebble-watch-face
 [htmlcanvas]: http://blog.gazler.com/blog/2013/01/30/writing-your-first-pebble-watchface/
 [edward]: https://github.com/epatel/
 [httpebble-fork]: https://github.com/epatel/httpebble-ios
@@ -37,7 +37,7 @@ Pretty awesome!
 ![Mybucketz screenshot](http://media.tumblr.com/6a78dd497fb864285b9456dcf2d65dae/tumblr_inline_mqd83aDvMs1qz4rgp.jpg)
 
 [mybucketz]: http://www.mybucketz.com/
-[al]: https://forums.getpebble.com/discussion/6694/watch-app-mybucketz-lets-you-see-your-facebook-and-twitter-feeds-on-your-wrist-httpebble#latest
+[al]: https://web.archive.org/web/20150416010225/http://forums.getpebble.com:80/discussion/6694/watch-app-mybucketz-lets-you-see-your-facebook-and-twitter-feeds-on-your-wrist-httpebble
 [mybucketzpbw]: http://www.mypebblefaces.com/view?fID=5074&aName=mybucketz&pageTitle=Facebook%2FTwitter+Feed+%28mybucketz%29&auID=6107
 
 ## Wear your barcode
@@ -46,14 +46,13 @@ We already knew that you could load your [starbucks card][pebble-starbucks]  in 
 
 So far the [technique used][barcodetechnique] involved generating an image online and creating a new watchface with that image embedded (thanks to http://www.watchface-generator.de/ for example).
 
-This is now getting even easier thanks to [frethop][frethop] _Wear Your Barcode_ watchface. It is available on [mypebblefaces.com][watchapp] and works with a companion [Android app][androidapp]: It supports carrying several barcodes in one watchface and you can save existing barcodes by scanning them with your phone.
+This is now getting even easier thanks to frethop _Wear Your Barcode_ watchface. It is available on [mypebblefaces.com][watchapp] and works with a companion [Android app][androidapp]: It supports carrying several barcodes in one watchface and you can save existing barcodes by scanning them with your phone.
 
 So what barcode will you wear? Let us know in the comments!
 
 [barcodetechnique]: http://www.reddit.com/r/pebble/comments/1dze2a/grocery_store_loyalty_card_on_pebble/
 [pebble-starbucks]: https://twitter.com/nickdube/status/331835268728512512
 [tesco]: http://www.modaco.com/topic/363454-turn-your-pebble-into-a-tesco-clubcard-with-a-custom-watchface/
-[frethop]: https://forums.getpebble.com/profile/1181/frethop
 
 [watchapp]: http://www.mypebblefaces.com/view?fID=5165&aName=frethop&pageTitle=WYB%3A+Wear+Your+Barcode&auID=1336
 [androidapp]: https://play.google.com/store/apps/details?id=com.kabestin.android.wristbarcode.view&hl=en

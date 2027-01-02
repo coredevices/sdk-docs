@@ -8,7 +8,7 @@ banner: /images/blog/fitcatbanner.png
 
 Has anyone been missing their Tamagotchi pet lately? If so, your prayers have 
 been answered! Meet 
-[FitCat](https://apps.getpebble.com/applications/552f63b406bedce1700000bb): the 
+[FitCat](https://apps.repebble.com/fitcat_552f63b406bedce1700000bb): the 
 “funniest way to live an active life.”
 
 
@@ -54,7 +54,7 @@ more!
 
 FitCat is the second app I created as a Pebble Developer. I developed a first 
 app called 
-[Match’em](https://apps.getpebble.com/applications/5433de4b79b9e561ea00002b) 
+[Match’em](https://apps.repebble.com/match-em_5433de4b79b9e561ea00002b) 
 when I received my Pebble Steel last year. It is a simple game that I made while
 learning how to use the Pebble SDK. Then, when the Pebble Time was announced, I 
 got motivated to develop something more ambitious: FitCat.

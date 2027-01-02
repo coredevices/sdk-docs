@@ -55,7 +55,7 @@ In summary:
    to approve it.
 2. When we get the signal that the app is approved, we inform developers that we 
 will soon be preparing a new release. Look for this 
-[announcement on the developer forums](https://forums.getpebble.com/discussion/12451/pebble-js-bundling-updates#latest) 
+[announcement on the developer forums](https://web.archive.org/web/20160331091411/https://forums.getpebble.com/discussion/12451/pebble-js-bundling-updates) 
 and our [@pebbledev](https://twitter.com/pebbledev) Twitter account.
 3. Updated JavaScript apps are collected and bundled in the iOS app and then 
 submitted in a new version to Apple. The cycle restarts.
@@ -80,7 +80,7 @@ Finally, this is what we are currently working on to improve the experience of
 developers publishing JavaScript applications:
 
 * We've set up a 
-[forum thread](https://forums.getpebble.com/discussion/12451/pebble-js-bundling-updates#latest) 
+[forum thread](https://web.archive.org/web/20160331091411/https://forums.getpebble.com/discussion/12451/pebble-js-bundling-updates) 
 to announce when we are going to grab JavaScript from the appstore to submit a 
 new build to Apple, and then when this version is available to iOS users;
 * We are updating the appstore documentation to explain how the process works;

@@ -33,7 +33,7 @@ related_examples:
     url: https://github.com/pebble-examples/simple-health-example
 ---
 
-[Pebble Health](https://blog.getpebble.com/2015/12/15/health/) provides builtin
+[Pebble Health](https://web.archive.org/web/20161207160057/https://blog.getpebble.com/2015/12/15/health/) provides builtin
 health data tracking to allow users to improve their activity and sleep habits.
 With SDK 3.9, the ``HealthService`` API opens this data up to developers to
 include and use within their apps. For example, a watchface could display a

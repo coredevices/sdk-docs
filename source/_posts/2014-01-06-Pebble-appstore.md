@@ -8,7 +8,7 @@ Dear Developers,
 
 Have you submitted your apps to the Pebble appstore?
 
-[Eric announced this morning at CES](https://blog.getpebble.com/?p=187) that the appstore will be officially released in late January. The 2.0 BETA period is coming to an end; users will soon get their hands on the amazing apps you have created.
+Eric announced this morning at CES that the appstore will be officially released in late January. The 2.0 BETA period is coming to an end; users will soon get their hands on the amazing apps you have created.
 
 Eric also announced a brand new Pebble: [Pebble Steel]({{ site.links.pebble }}/steel). We have a few to give away to the developer community. Keep reading for more information!
 
@@ -20,7 +20,7 @@ Appstore launches do not happen often and we all know this is a big opportunity;
 
 ## Submitting an application to the Pebble appstore
 
-Submitting an application is a free and very easy process that only takes a few minutes. Just head to our [developer dashboard](https://dev-portal.getpebble.com) and upload your application and a few images.
+Submitting an application is a free and very easy process that only takes a few minutes. Just head to our [developer dashboard](https://web.archive.org/web/20161207162737/https://dev-portal.getpebble.com/) and upload your application and a few images.
 
 We have prepared some resources to help you:
 
@@ -59,7 +59,7 @@ As previously mentioned in [the appstore announcement](/blog/2013/12/18/All-Aboa
 
 We will continue releasing BETA versions of the 2.0 firmware and mobile apps as we have in the past. Your help finding and fixing bugs is extremely appreciated.
 
-The forums are a great way to work together with other Pebble developers, so please consider posting there first. We review every post in the [Developer Discussions](https://forums.getpebble.com/categories/developer-discussion).
+The forums are a great way to work together with other Pebble developers, so please consider posting there first. We review every post in the [Developer Discussions](https://forum.repebble.com/c/developers-ask-questions-and-get-help/7).
 
 Two tips that go a long way towards helping us fix bugs faster:
 
@@ -69,15 +69,11 @@ Two tips that go a long way towards helping us fix bugs faster:
 
 ## CloudPebble update
 
-[@KatharineBerry](https://twitter.com/KatharineBerry) just pushed a [major update to CloudPebble](http://blog.cloudpebble.net/2013/12/sdk-2-0-developer-mode/) for SDK 2.0, so if you haven't used CloudPebble in awhile, definitely take some time to check out the new changes!
-
-![CloudPebble installing app](http://blog.cloudpebble.net/wp-content/uploads/2013/12/Screen-Shot-2013-12-25-at-12.05.27.png)
+[@KatharineBerry](https://twitter.com/KatharineBerry) just pushed a [major update to CloudPebble](https://web.archive.org/web/20150101185206/http://blog.cloudpebble.net:80/2013/12/sdk-2-0-developer-mode) for SDK 2.0, so if you haven't used CloudPebble in awhile, definitely take some time to check out the new changes!
 
 CloudPebble now allows you to input your phone IP address and install an application over the air from your browser. You can also view a console with realtime logs from your app.
 
-![CloudPebble logs](http://blog.cloudpebble.net/wp-content/uploads/2013/12/Screen-Shot-2013-12-25-at-12.09.05.png)
-
-This is an excellent way to get started, and by far the best option for Windows developers. [Give it a try!](https://cloudpebble.net/)
+This is an excellent way to get started, and by far the best option for Windows developers. [Give it a try!](https://cloudpebble.repebble.com/)
 
 ## Check out Pebble Steel!
 
